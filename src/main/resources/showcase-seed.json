@@ -1,0 +1,160 @@
+{
+ "authors": [
+  {
+   "userId": "974d3f5e-ed96-5fee-8674-fcb5cef5470b",
+   "email": "auser@takumi.test",
+   "displayName": "A User",
+   "bio": "Battle station enthusiast"
+  },
+  {
+   "userId": "385de0c1-089b-5fe2-84d9-8218e1421501",
+   "email": "mara@takumi.test",
+   "displayName": "Mara K.",
+   "bio": "Small builds only"
+  },
+  {
+   "userId": "4e23796c-47df-58d7-9f16-862fa3444f03",
+   "email": "theo@takumi.test",
+   "displayName": "Theo R.",
+   "bio": "Video editor"
+  }
+ ],
+ "posts": [
+  {
+   "author": "974d3f5e-ed96-5fee-8674-fcb5cef5470b",
+   "title": "A User's Build",
+   "description": "A simple and mostly all-black dual monitor battle station built for 4K gaming.",
+   "buildName": "A User's Build",
+   "parts": [
+    {
+     "partId": "b99e5672-5596-57f6-a75c-72f9480a2d73",
+     "quantity": 1
+    },
+    {
+     "partId": "5d514328-5fbe-5c75-9ffd-1e885a781cc4",
+     "quantity": 1
+    },
+    {
+     "partId": "94735d2a-4eb1-5fa8-b250-62b366964f5d",
+     "quantity": 1
+    },
+    {
+     "partId": "87fec55c-e25d-5d51-bebf-0498a3fe4fca",
+     "quantity": 1
+    },
+    {
+     "partId": "3a4a44f0-b39c-509b-ac79-ad4fabd80f9e",
+     "quantity": 1
+    },
+    {
+     "partId": "224ae5ca-ce2c-5bf3-a288-f006f190b9a9",
+     "quantity": 1
+    },
+    {
+     "partId": "1bd3982f-d500-5efb-bfce-696b9bbe056a",
+     "quantity": 1
+    },
+    {
+     "partId": "2db1460b-1366-5896-916b-dd6ee664e134",
+     "quantity": 1
+    },
+    {
+     "partId": "dfd53ebf-0050-596b-95fd-00dede92f528",
+     "quantity": 1
+    },
+    {
+     "partId": "85aba964-b785-5f5b-a85a-0c8da723c541",
+     "quantity": 1
+    },
+    {
+     "partId": "d0cf29cf-a89c-5b7b-8200-1fd6a694744f",
+     "quantity": 1
+    },
+    {
+     "partId": "61ad6759-d6d8-5e28-b78e-e150fa203604",
+     "quantity": 2
+    }
+   ]
+  },
+  {
+   "author": "385de0c1-089b-5fe2-84d9-8218e1421501",
+   "title": "Shoebox 1440p",
+   "description": "Mini-ITX, a 240mm liquid cooler, and still plenty fast at 1440p.",
+   "buildName": "Shoebox 1440p",
+   "parts": [
+    {
+     "partId": "b41c77ed-51a4-55c6-b903-71e22a37ffaf",
+     "quantity": 1
+    },
+    {
+     "partId": "b4d80148-572c-5a84-98b7-500ce49efade",
+     "quantity": 1
+    },
+    {
+     "partId": "4ef99d94-93f7-5976-ab05-175028e4fa51",
+     "quantity": 1
+    },
+    {
+     "partId": "913c3075-e83f-592b-9360-cf670225bcd0",
+     "quantity": 1
+    },
+    {
+     "partId": "1d0dfcf6-8e4d-51a7-9410-b4c2e0e8cb8f",
+     "quantity": 1
+    },
+    {
+     "partId": "89cb6251-8232-5063-873e-6954acc522d0",
+     "quantity": 1
+    },
+    {
+     "partId": "737239bb-aba4-5445-a252-b83d6ade55fb",
+     "quantity": 1
+    },
+    {
+     "partId": "0c494d16-dff0-578f-ab1d-e1afa630d9d0",
+     "quantity": 1
+    }
+   ]
+  },
+  {
+   "author": "4e23796c-47df-58d7-9f16-862fa3444f03",
+   "title": "Edit Bay",
+   "description": "Built for 4K timelines and long renders.",
+   "buildName": "Edit Bay",
+   "parts": [
+    {
+     "partId": "757ca57e-bcdf-5474-b7e4-c3fef4296f55",
+     "quantity": 1
+    },
+    {
+     "partId": "6910153d-273a-5392-97b1-e686e3ee7cc2",
+     "quantity": 1
+    },
+    {
+     "partId": "5efe4e01-020f-5971-942b-01d191418b0a",
+     "quantity": 1
+    },
+    {
+     "partId": "58e89f77-609a-508d-b3b8-d2803f736205",
+     "quantity": 1
+    },
+    {
+     "partId": "d53c4878-0789-50b9-875e-129477efc9b1",
+     "quantity": 1
+    },
+    {
+     "partId": "afb9209c-4130-569f-a1b8-0a9ec483a7df",
+     "quantity": 1
+    },
+    {
+     "partId": "bfe24896-ca7e-5956-bd33-9be75f99ba48",
+     "quantity": 1
+    },
+    {
+     "partId": "414c49c5-0273-5217-881d-75cfcb6f8480",
+     "quantity": 1
+    }
+   ]
+  }
+ ]
+}

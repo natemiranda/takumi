@@ -1,0 +1,1103 @@
+{
+ "scenarios": [
+  {
+   "name": "seed posts",
+   "ops": [
+    {
+     "op": "listPosts"
+    },
+    {
+     "op": "getPost",
+     "idx": 0
+    },
+    {
+     "op": "getPost",
+     "idx": 1
+    },
+    {
+     "op": "getPost",
+     "idx": 2
+    }
+   ],
+   "results": [
+    {
+     "op": "listPosts",
+     "posts": [
+      {
+       "title": "A User's Build",
+       "description": "A simple and mostly all-black dual monitor battle station built for 4K gaming.",
+       "author": "A User",
+       "totalPrice": 8050,
+       "tier": "ENTHUSIAST",
+       "photoCount": 3
+      },
+      {
+       "title": "Shoebox 1440p",
+       "description": "Mini-ITX, a 240mm liquid cooler, and still plenty fast at 1440p.",
+       "author": "Mara K.",
+       "totalPrice": 2227,
+       "tier": "MID_RANGE",
+       "photoCount": 1
+      },
+      {
+       "title": "Edit Bay",
+       "description": "Built for 4K timelines and long renders.",
+       "author": "Theo R.",
+       "totalPrice": 3850,
+       "tier": "HIGH_END",
+       "photoCount": 1
+      }
+     ]
+    },
+    {
+     "op": "getPost",
+     "post": {
+      "title": "A User's Build",
+      "description": "A simple and mostly all-black dual monitor battle station built for 4K gaming.",
+      "author": "A User",
+      "totalPrice": 8050,
+      "tier": "ENTHUSIAST",
+      "photoCount": 3,
+      "build": {
+       "name": "A User's Build",
+       "status": "PUBLISHED",
+       "partIds": [
+        "p-cpu-ryzen-7-9850x3d",
+        "p-gpu-tuf-gaming-rtx-5090-oc",
+        "p-motherboard-mag-b850-tomahawk-max-wifi-ii",
+        "p-storage-9100-pro-w-heatsink-2tb",
+        "p-storage-wd-black-sn8100-4tb",
+        "p-psu-rm1000x-atx-3-1",
+        "p-ram-vengeance-32gb-cl30",
+        "p-monitor-aw2725q",
+        "p-monitor-aw2726dm",
+        "p-case-h9-flow-2025",
+        "p-cooler-kraken-elite-360-rgb-2025",
+        "p-fans-uni-fan-sl-wireless-120-3-pack"
+       ],
+       "totalPrice": 8050,
+       "issueTypes": []
+      }
+     }
+    },
+    {
+     "op": "getPost",
+     "post": {
+      "title": "Shoebox 1440p",
+      "description": "Mini-ITX, a 240mm liquid cooler, and still plenty fast at 1440p.",
+      "author": "Mara K.",
+      "totalPrice": 2227,
+      "tier": "MID_RANGE",
+      "photoCount": 1,
+      "build": {
+       "name": "Shoebox 1440p",
+       "status": "PUBLISHED",
+       "partIds": [
+        "p-cpu-ryzen-5-9600",
+        "p-gpu-geforce-rtx-5070-founders-edition",
+        "p-motherboard-b850i-lightning-wifi",
+        "p-ram-pro-overclocking-32gb",
+        "p-storage-wd-black-sn8100-2tb",
+        "p-psu-mag-a850gl-pcie5",
+        "p-cooler-liquid-freezer-iii-pro-240",
+        "p-case-nr200p-v3"
+       ],
+       "totalPrice": 2227,
+       "issueTypes": []
+      }
+     }
+    },
+    {
+     "op": "getPost",
+     "post": {
+      "title": "Edit Bay",
+      "description": "Built for 4K timelines and long renders.",
+      "author": "Theo R.",
+      "totalPrice": 3850,
+      "tier": "HIGH_END",
+      "photoCount": 1,
+      "build": {
+       "name": "Edit Bay",
+       "status": "PUBLISHED",
+       "partIds": [
+        "p-cpu-core-ultra-7-270k-plus",
+        "p-gpu-geforce-rtx-5080-founders-edition",
+        "p-motherboard-mag-z890-tomahawk-wifi-ii",
+        "p-ram-vengeance-rgb-64gb",
+        "p-storage-t710-4tb",
+        "p-psu-rm1000e-atx-3-1",
+        "p-cooler-liquid-freezer-iii-pro-360",
+        "p-case-summit"
+       ],
+       "totalPrice": 3850,
+       "issueTypes": []
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "guest cannot publish",
+   "ops": [
+    {
+     "op": "create"
+    },
+    {
+     "op": "add",
+     "partId": "p-cpu-ryzen-5-7400f",
+     "quantity": null
+    },
+    {
+     "op": "publish",
+     "title": "My rig",
+     "description": "  nice  ",
+     "photos": []
+    }
+   ],
+   "results": [
+    {
+     "op": "create",
+     "ok": true
+    },
+    {
+     "op": "add",
+     "ok": true
+    },
+    {
+     "op": "publish",
+     "error": {
+      "status": 401,
+      "code": "SIGN_IN_REQUIRED",
+      "message": "Sign in to do that."
+     }
+    }
+   ]
+  },
+  {
+   "name": "publish validation order",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "create"
+    },
+    {
+     "op": "publish",
+     "title": "My rig",
+     "description": "  nice  ",
+     "photos": []
+    },
+    {
+     "op": "add",
+     "partId": "p-cpu-ryzen-5-7400f",
+     "quantity": null
+    },
+    {
+     "op": "publish",
+     "title": "",
+     "description": "  nice  ",
+     "photos": []
+    },
+    {
+     "op": "publish",
+     "title": "   ",
+     "description": "  nice  ",
+     "photos": []
+    },
+    {
+     "op": "publish",
+     "title": "Good title",
+     "description": "  nice  ",
+     "photos": []
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "ok": true
+    },
+    {
+     "op": "create",
+     "ok": true
+    },
+    {
+     "op": "publish",
+     "error": {
+      "status": 422,
+      "code": "EMPTY_BUILD",
+      "message": "Add at least one part before publishing."
+     }
+    },
+    {
+     "op": "add",
+     "ok": true
+    },
+    {
+     "op": "publish",
+     "error": {
+      "status": 422,
+      "code": "TITLE_REQUIRED",
+      "message": "Give your post a title."
+     }
+    },
+    {
+     "op": "publish",
+     "error": {
+      "status": 422,
+      "code": "TITLE_REQUIRED",
+      "message": "Give your post a title."
+     }
+    },
+    {
+     "op": "publish",
+     "post": {
+      "title": "Good title",
+      "description": "nice",
+      "author": "Takumi Builder",
+      "totalPrice": 119,
+      "tier": "MID_RANGE",
+      "photoCount": 0,
+      "build": {
+       "name": "Untitled build",
+       "status": "PUBLISHED",
+       "partIds": [
+        "p-cpu-ryzen-5-7400f"
+       ],
+       "totalPrice": 119,
+       "issueTypes": []
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "publish twice",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "create"
+    },
+    {
+     "op": "add",
+     "partId": "p-cpu-ryzen-5-7400f",
+     "quantity": null
+    },
+    {
+     "op": "publish",
+     "title": "First",
+     "description": "  nice  ",
+     "photos": []
+    },
+    {
+     "op": "publish",
+     "title": "Second",
+     "description": "  nice  ",
+     "photos": []
+    },
+    {
+     "op": "listBuilds"
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "ok": true
+    },
+    {
+     "op": "create",
+     "ok": true
+    },
+    {
+     "op": "add",
+     "ok": true
+    },
+    {
+     "op": "publish",
+     "post": {
+      "title": "First",
+      "description": "nice",
+      "author": "Takumi Builder",
+      "totalPrice": 119,
+      "tier": "MID_RANGE",
+      "photoCount": 0,
+      "build": {
+       "name": "Untitled build",
+       "status": "PUBLISHED",
+       "partIds": [
+        "p-cpu-ryzen-5-7400f"
+       ],
+       "totalPrice": 119,
+       "issueTypes": []
+      }
+     }
+    },
+    {
+     "op": "publish",
+     "error": {
+      "status": 409,
+      "code": "ALREADY_PUBLISHED",
+      "message": "This build is already in the showcase."
+     }
+    },
+    {
+     "op": "listBuilds",
+     "builds": [
+      {
+       "name": "Untitled build",
+       "status": "PUBLISHED"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "published post leads the list",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "create"
+    },
+    {
+     "op": "add",
+     "partId": "p-cpu-ryzen-5-7400f",
+     "quantity": null
+    },
+    {
+     "op": "add",
+     "partId": "p-gpu-arc-b570-challenger",
+     "quantity": null
+    },
+    {
+     "op": "publish",
+     "title": "Newest",
+     "description": "text",
+     "photos": [
+      "a.png",
+      "b.png"
+     ]
+    },
+    {
+     "op": "listPosts"
+    },
+    {
+     "op": "getPost",
+     "idx": 0
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "ok": true
+    },
+    {
+     "op": "create",
+     "ok": true
+    },
+    {
+     "op": "add",
+     "ok": true
+    },
+    {
+     "op": "add",
+     "ok": true
+    },
+    {
+     "op": "publish",
+     "post": {
+      "title": "Newest",
+      "description": "text",
+      "author": "Takumi Builder",
+      "totalPrice": 348,
+      "tier": "ENTRY_LEVEL",
+      "photoCount": 2,
+      "build": {
+       "name": "Untitled build",
+       "status": "PUBLISHED",
+       "partIds": [
+        "p-cpu-ryzen-5-7400f",
+        "p-gpu-arc-b570-challenger"
+       ],
+       "totalPrice": 348,
+       "issueTypes": []
+      }
+     }
+    },
+    {
+     "op": "listPosts",
+     "posts": [
+      {
+       "title": "Newest",
+       "description": "text",
+       "author": "Takumi Builder",
+       "totalPrice": 348,
+       "tier": "ENTRY_LEVEL",
+       "photoCount": 2
+      },
+      {
+       "title": "A User's Build",
+       "description": "A simple and mostly all-black dual monitor battle station built for 4K gaming.",
+       "author": "A User",
+       "totalPrice": 8050,
+       "tier": "ENTHUSIAST",
+       "photoCount": 3
+      },
+      {
+       "title": "Shoebox 1440p",
+       "description": "Mini-ITX, a 240mm liquid cooler, and still plenty fast at 1440p.",
+       "author": "Mara K.",
+       "totalPrice": 2227,
+       "tier": "MID_RANGE",
+       "photoCount": 1
+      },
+      {
+       "title": "Edit Bay",
+       "description": "Built for 4K timelines and long renders.",
+       "author": "Theo R.",
+       "totalPrice": 3850,
+       "tier": "HIGH_END",
+       "photoCount": 1
+      }
+     ]
+    },
+    {
+     "op": "getPost",
+     "post": {
+      "title": "Newest",
+      "description": "text",
+      "author": "Takumi Builder",
+      "totalPrice": 348,
+      "tier": "ENTRY_LEVEL",
+      "photoCount": 2,
+      "build": {
+       "name": "Untitled build",
+       "status": "PUBLISHED",
+       "partIds": [
+        "p-cpu-ryzen-5-7400f",
+        "p-gpu-arc-b570-challenger"
+       ],
+       "totalPrice": 348,
+       "issueTypes": []
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "trim title and description",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "create"
+    },
+    {
+     "op": "add",
+     "partId": "p-cpu-ryzen-5-7400f",
+     "quantity": null
+    },
+    {
+     "op": "publish",
+     "title": "  Padded  ",
+     "description": "  words  ",
+     "photos": []
+    },
+    {
+     "op": "getPost",
+     "idx": 0
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "ok": true
+    },
+    {
+     "op": "create",
+     "ok": true
+    },
+    {
+     "op": "add",
+     "ok": true
+    },
+    {
+     "op": "publish",
+     "post": {
+      "title": "Padded",
+      "description": "words",
+      "author": "Takumi Builder",
+      "totalPrice": 119,
+      "tier": "MID_RANGE",
+      "photoCount": 0,
+      "build": {
+       "name": "Untitled build",
+       "status": "PUBLISHED",
+       "partIds": [
+        "p-cpu-ryzen-5-7400f"
+       ],
+       "totalPrice": 119,
+       "issueTypes": []
+      }
+     }
+    },
+    {
+     "op": "getPost",
+     "post": {
+      "title": "Padded",
+      "description": "words",
+      "author": "Takumi Builder",
+      "totalPrice": 119,
+      "tier": "MID_RANGE",
+      "photoCount": 0,
+      "build": {
+       "name": "Untitled build",
+       "status": "PUBLISHED",
+       "partIds": [
+        "p-cpu-ryzen-5-7400f"
+       ],
+       "totalPrice": 119,
+       "issueTypes": []
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "copy a seed post as guest",
+   "ops": [
+    {
+     "op": "copyPost",
+     "idx": 0
+    },
+    {
+     "op": "copyPost",
+     "idx": 0
+    },
+    {
+     "op": "getCart"
+    }
+   ],
+   "results": [
+    {
+     "op": "copyPost",
+     "cart": {
+      "itemCount": 13,
+      "subtotal": 8050,
+      "lines": [
+       {
+        "partId": "p-cpu-ryzen-7-9850x3d",
+        "quantity": 1
+       },
+       {
+        "partId": "p-gpu-tuf-gaming-rtx-5090-oc",
+        "quantity": 1
+       },
+       {
+        "partId": "p-motherboard-mag-b850-tomahawk-max-wifi-ii",
+        "quantity": 1
+       },
+       {
+        "partId": "p-storage-9100-pro-w-heatsink-2tb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-storage-wd-black-sn8100-4tb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-psu-rm1000x-atx-3-1",
+        "quantity": 1
+       },
+       {
+        "partId": "p-ram-vengeance-32gb-cl30",
+        "quantity": 1
+       },
+       {
+        "partId": "p-monitor-aw2725q",
+        "quantity": 1
+       },
+       {
+        "partId": "p-monitor-aw2726dm",
+        "quantity": 1
+       },
+       {
+        "partId": "p-case-h9-flow-2025",
+        "quantity": 1
+       },
+       {
+        "partId": "p-cooler-kraken-elite-360-rgb-2025",
+        "quantity": 1
+       },
+       {
+        "partId": "p-fans-uni-fan-sl-wireless-120-3-pack",
+        "quantity": 2
+       }
+      ]
+     }
+    },
+    {
+     "op": "copyPost",
+     "cart": {
+      "itemCount": 26,
+      "subtotal": 16100,
+      "lines": [
+       {
+        "partId": "p-cpu-ryzen-7-9850x3d",
+        "quantity": 2
+       },
+       {
+        "partId": "p-gpu-tuf-gaming-rtx-5090-oc",
+        "quantity": 2
+       },
+       {
+        "partId": "p-motherboard-mag-b850-tomahawk-max-wifi-ii",
+        "quantity": 2
+       },
+       {
+        "partId": "p-storage-9100-pro-w-heatsink-2tb",
+        "quantity": 2
+       },
+       {
+        "partId": "p-storage-wd-black-sn8100-4tb",
+        "quantity": 2
+       },
+       {
+        "partId": "p-psu-rm1000x-atx-3-1",
+        "quantity": 2
+       },
+       {
+        "partId": "p-ram-vengeance-32gb-cl30",
+        "quantity": 2
+       },
+       {
+        "partId": "p-monitor-aw2725q",
+        "quantity": 2
+       },
+       {
+        "partId": "p-monitor-aw2726dm",
+        "quantity": 2
+       },
+       {
+        "partId": "p-case-h9-flow-2025",
+        "quantity": 2
+       },
+       {
+        "partId": "p-cooler-kraken-elite-360-rgb-2025",
+        "quantity": 2
+       },
+       {
+        "partId": "p-fans-uni-fan-sl-wireless-120-3-pack",
+        "quantity": 4
+       }
+      ]
+     }
+    },
+    {
+     "op": "getCart",
+     "cart": {
+      "itemCount": 26,
+      "subtotal": 16100,
+      "lines": [
+       {
+        "partId": "p-cpu-ryzen-7-9850x3d",
+        "quantity": 2
+       },
+       {
+        "partId": "p-gpu-tuf-gaming-rtx-5090-oc",
+        "quantity": 2
+       },
+       {
+        "partId": "p-motherboard-mag-b850-tomahawk-max-wifi-ii",
+        "quantity": 2
+       },
+       {
+        "partId": "p-storage-9100-pro-w-heatsink-2tb",
+        "quantity": 2
+       },
+       {
+        "partId": "p-storage-wd-black-sn8100-4tb",
+        "quantity": 2
+       },
+       {
+        "partId": "p-psu-rm1000x-atx-3-1",
+        "quantity": 2
+       },
+       {
+        "partId": "p-ram-vengeance-32gb-cl30",
+        "quantity": 2
+       },
+       {
+        "partId": "p-monitor-aw2725q",
+        "quantity": 2
+       },
+       {
+        "partId": "p-monitor-aw2726dm",
+        "quantity": 2
+       },
+       {
+        "partId": "p-case-h9-flow-2025",
+        "quantity": 2
+       },
+       {
+        "partId": "p-cooler-kraken-elite-360-rgb-2025",
+        "quantity": 2
+       },
+       {
+        "partId": "p-fans-uni-fan-sl-wireless-120-3-pack",
+        "quantity": 4
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "copy into an account cart",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "getCart"
+    },
+    {
+     "op": "copyPost",
+     "idx": 1
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "ok": true
+    },
+    {
+     "op": "getCart",
+     "cart": {
+      "itemCount": 0,
+      "subtotal": 0,
+      "lines": []
+     }
+    },
+    {
+     "op": "copyPost",
+     "cart": {
+      "itemCount": 8,
+      "subtotal": 2227,
+      "lines": [
+       {
+        "partId": "p-cpu-ryzen-5-9600",
+        "quantity": 1
+       },
+       {
+        "partId": "p-gpu-geforce-rtx-5070-founders-edition",
+        "quantity": 1
+       },
+       {
+        "partId": "p-motherboard-b850i-lightning-wifi",
+        "quantity": 1
+       },
+       {
+        "partId": "p-ram-pro-overclocking-32gb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-storage-wd-black-sn8100-2tb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-psu-mag-a850gl-pcie5",
+        "quantity": 1
+       },
+       {
+        "partId": "p-cooler-liquid-freezer-iii-pro-240",
+        "quantity": 1
+       },
+       {
+        "partId": "p-case-nr200p-v3",
+        "quantity": 1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "unknown post",
+   "ops": [
+    {
+     "op": "getPostBad"
+    },
+    {
+     "op": "copyPostBad"
+    }
+   ],
+   "results": [
+    {
+     "op": "getPostBad",
+     "error": {
+      "status": 404,
+      "code": "NOT_FOUND",
+      "message": "That post no longer exists."
+     }
+    },
+    {
+     "op": "copyPostBad",
+     "error": {
+      "status": 404,
+      "code": "NOT_FOUND",
+      "message": "That post no longer exists."
+     }
+    }
+   ]
+  },
+  {
+   "name": "deleting the build removes the post",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "create"
+    },
+    {
+     "op": "add",
+     "partId": "p-cpu-ryzen-5-7400f",
+     "quantity": null
+    },
+    {
+     "op": "publish",
+     "title": "Short lived",
+     "description": "  nice  ",
+     "photos": []
+    },
+    {
+     "op": "listPosts"
+    },
+    {
+     "op": "deleteBuild"
+    },
+    {
+     "op": "listPosts"
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "ok": true
+    },
+    {
+     "op": "create",
+     "ok": true
+    },
+    {
+     "op": "add",
+     "ok": true
+    },
+    {
+     "op": "publish",
+     "post": {
+      "title": "Short lived",
+      "description": "nice",
+      "author": "Takumi Builder",
+      "totalPrice": 119,
+      "tier": "MID_RANGE",
+      "photoCount": 0,
+      "build": {
+       "name": "Untitled build",
+       "status": "PUBLISHED",
+       "partIds": [
+        "p-cpu-ryzen-5-7400f"
+       ],
+       "totalPrice": 119,
+       "issueTypes": []
+      }
+     }
+    },
+    {
+     "op": "listPosts",
+     "posts": [
+      {
+       "title": "Short lived",
+       "description": "nice",
+       "author": "Takumi Builder",
+       "totalPrice": 119,
+       "tier": "MID_RANGE",
+       "photoCount": 0
+      },
+      {
+       "title": "A User's Build",
+       "description": "A simple and mostly all-black dual monitor battle station built for 4K gaming.",
+       "author": "A User",
+       "totalPrice": 8050,
+       "tier": "ENTHUSIAST",
+       "photoCount": 3
+      },
+      {
+       "title": "Shoebox 1440p",
+       "description": "Mini-ITX, a 240mm liquid cooler, and still plenty fast at 1440p.",
+       "author": "Mara K.",
+       "totalPrice": 2227,
+       "tier": "MID_RANGE",
+       "photoCount": 1
+      },
+      {
+       "title": "Edit Bay",
+       "description": "Built for 4K timelines and long renders.",
+       "author": "Theo R.",
+       "totalPrice": 3850,
+       "tier": "HIGH_END",
+       "photoCount": 1
+      }
+     ]
+    },
+    {
+     "op": "deleteBuild",
+     "ok": true
+    },
+    {
+     "op": "listPosts",
+     "posts": [
+      {
+       "title": "A User's Build",
+       "description": "A simple and mostly all-black dual monitor battle station built for 4K gaming.",
+       "author": "A User",
+       "totalPrice": 8050,
+       "tier": "ENTHUSIAST",
+       "photoCount": 3
+      },
+      {
+       "title": "Shoebox 1440p",
+       "description": "Mini-ITX, a 240mm liquid cooler, and still plenty fast at 1440p.",
+       "author": "Mara K.",
+       "totalPrice": 2227,
+       "tier": "MID_RANGE",
+       "photoCount": 1
+      },
+      {
+       "title": "Edit Bay",
+       "description": "Built for 4K timelines and long renders.",
+       "author": "Theo R.",
+       "totalPrice": 3850,
+       "tier": "HIGH_END",
+       "photoCount": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "post shows live issues",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "create"
+    },
+    {
+     "op": "add",
+     "partId": "p-cpu-ryzen-5-7400f",
+     "quantity": null
+    },
+    {
+     "op": "add",
+     "partId": "p-motherboard-tuf-gaming-b850-plus-wifi",
+     "quantity": null
+    },
+    {
+     "op": "add",
+     "partId": "p-gpu-arc-b570-challenger",
+     "quantity": null
+    },
+    {
+     "op": "publish",
+     "title": "Mismatch maybe",
+     "description": "  nice  ",
+     "photos": []
+    },
+    {
+     "op": "getPost",
+     "idx": 0
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "ok": true
+    },
+    {
+     "op": "create",
+     "ok": true
+    },
+    {
+     "op": "add",
+     "ok": true
+    },
+    {
+     "op": "add",
+     "ok": true
+    },
+    {
+     "op": "add",
+     "ok": true
+    },
+    {
+     "op": "publish",
+     "post": {
+      "title": "Mismatch maybe",
+      "description": "nice",
+      "author": "Takumi Builder",
+      "totalPrice": 557,
+      "tier": "ENTRY_LEVEL",
+      "photoCount": 0,
+      "build": {
+       "name": "Untitled build",
+       "status": "PUBLISHED",
+       "partIds": [
+        "p-cpu-ryzen-5-7400f",
+        "p-motherboard-tuf-gaming-b850-plus-wifi",
+        "p-gpu-arc-b570-challenger"
+       ],
+       "totalPrice": 557,
+       "issueTypes": []
+      }
+     }
+    },
+    {
+     "op": "getPost",
+     "post": {
+      "title": "Mismatch maybe",
+      "description": "nice",
+      "author": "Takumi Builder",
+      "totalPrice": 557,
+      "tier": "ENTRY_LEVEL",
+      "photoCount": 0,
+      "build": {
+       "name": "Untitled build",
+       "status": "PUBLISHED",
+       "partIds": [
+        "p-cpu-ryzen-5-7400f",
+        "p-motherboard-tuf-gaming-b850-plus-wifi",
+        "p-gpu-arc-b570-challenger"
+       ],
+       "totalPrice": 557,
+       "issueTypes": []
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

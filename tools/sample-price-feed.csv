@@ -1,0 +1,373 @@
+part,retailer,price,in_stock
+AMD Ryzen 5 7400F,B&H,119,yes
+AMD Ryzen 5 7400F,Newegg,129,no
+AMD Ryzen 5 7400F,Amazon,125,no
+AMD Ryzen 5 9500F,Newegg,247,yes
+AMD Ryzen 5 9500F,Amazon,186,yes
+AMD Ryzen 5 9500F,Micro Center,184,yes
+AMD Ryzen 5 9600,B&H,219,yes
+AMD Ryzen 5 9600,Newegg,250,no
+AMD Ryzen 5 9600,Amazon,220,no
+AMD Ryzen 7 9700F,Newegg,290,yes
+AMD Ryzen 7 9700F,Amazon,289,yes
+AMD Ryzen 7 9700F,Micro Center,291,yes
+AMD Ryzen 7 9850X3D,B&H,454,yes
+AMD Ryzen 7 9850X3D,Newegg,484,yes
+AMD Ryzen 7 9850X3D,Amazon,455,yes
+AMD Ryzen 9 9900X3D,B&H,540,no
+AMD Ryzen 9 9900X3D,Newegg,599,no
+AMD Ryzen 9 9900X3D,Amazon,509,yes
+AMD Ryzen 9 9950X3D,Newegg,699,no
+AMD Ryzen 9 9950X3D,Amazon,620,yes
+AMD Ryzen 9 9950X3D,Micro Center,580,no
+AMD Ryzen 9 9950X3D2 Dual Edition,Newegg,899,yes
+AMD Ryzen 9 9950X3D2 Dual Edition,Amazon,799,yes
+AMD Ryzen 9 9950X3D2 Dual Edition,Micro Center,770,yes
+Intel Core Ultra 5 225F,Micro Center,220,yes
+Intel Core Ultra 5 225F,B&H,163,yes
+Intel Core Ultra 5 225F,Newegg,152,yes
+Intel Core Ultra 5 235,B&H,269,yes
+Intel Core Ultra 5 235,Newegg,283,no
+Intel Core Ultra 5 235,Amazon,284,no
+Intel Core Ultra 5 250K Plus,B&H,221,yes
+Intel Core Ultra 5 250K Plus,Newegg,222,no
+Intel Core Ultra 5 250K Plus,Amazon,220,yes
+Intel Core Ultra 7 265F,Newegg,370,no
+Intel Core Ultra 7 265F,Amazon,388,yes
+Intel Core Ultra 7 265F,Micro Center,349,yes
+Intel Core Ultra 7 270K Plus,B&H,330,yes
+Intel Core Ultra 7 270K Plus,Newegg,312,yes
+Intel Core Ultra 7 270K Plus,Amazon,263,yes
+Intel Core Ultra 9 285,Micro Center,569,yes
+Intel Core Ultra 9 285,B&H,660,yes
+Intel Core Ultra 9 285,Newegg,640,yes
+ASRock Arc B570 Challenger,Micro Center,240,no
+ASRock Arc B570 Challenger,B&H,229,yes
+ASRock Arc B570 Challenger,Newegg,290,no
+Gigabyte GeForce RTX 5050 Windforce OC,B&H,299,yes
+Gigabyte GeForce RTX 5050 Windforce OC,Newegg,575,yes
+Gigabyte GeForce RTX 5050 Windforce OC,Amazon,326,no
+ASUS GeForce RTX 5060 Dual OC,Amazon,510,yes
+ASUS GeForce RTX 5060 Dual OC,Micro Center,470,no
+ASUS GeForce RTX 5060 Dual OC,B&H,471,no
+MSI GeForce RTX 5060 Ti 8GB Ventus 2X,Micro Center,490,yes
+MSI GeForce RTX 5060 Ti 8GB Ventus 2X,B&H,550,no
+MSI GeForce RTX 5060 Ti 8GB Ventus 2X,Newegg,551,yes
+MSI GeForce RTX 5060 Ti 16GB Ventus 2X,B&H,479,yes
+MSI GeForce RTX 5060 Ti 16GB Ventus 2X,Newegg,517,yes
+MSI GeForce RTX 5060 Ti 16GB Ventus 2X,Amazon,979,yes
+XFX Radeon RX 9060 XT 8GB Swift,Amazon,325,yes
+XFX Radeon RX 9060 XT 8GB Swift,Micro Center,400,yes
+XFX Radeon RX 9060 XT 8GB Swift,B&H,326,yes
+Sapphire Radeon RX 9060 XT 16GB Pulse,Micro Center,393,yes
+Sapphire Radeon RX 9060 XT 16GB Pulse,B&H,390,yes
+Sapphire Radeon RX 9060 XT 16GB Pulse,Newegg,750,yes
+NVIDIA GeForce RTX 5070 Founders Edition,Micro Center,630,yes
+NVIDIA GeForce RTX 5070 Founders Edition,B&H,629,yes
+NVIDIA GeForce RTX 5070 Founders Edition,Newegg,631,yes
+ASUS GeForce RTX 5070 Prime OC,Amazon,909,yes
+ASUS GeForce RTX 5070 Prime OC,Micro Center,960,no
+ASUS GeForce RTX 5070 Prime OC,B&H,910,yes
+XFX Radeon RX 9070 Swift,B&H,667,yes
+XFX Radeon RX 9070 Swift,Newegg,1095,yes
+XFX Radeon RX 9070 Swift,Amazon,860,yes
+PowerColor Radeon RX 9070 XT Hellhound,B&H,759,yes
+PowerColor Radeon RX 9070 XT Hellhound,Newegg,1254,yes
+PowerColor Radeon RX 9070 XT Hellhound,Amazon,820,no
+Sapphire Radeon RX 9070 XT Nitro+,Amazon,1100,yes
+Sapphire Radeon RX 9070 XT Nitro+,Micro Center,1200,yes
+Sapphire Radeon RX 9070 XT Nitro+,B&H,887,yes
+MSI GeForce RTX 5070 Ti Ventus 3X OC,Amazon,1787,yes
+MSI GeForce RTX 5070 Ti Ventus 3X OC,Micro Center,1600,no
+MSI GeForce RTX 5070 Ti Ventus 3X OC,B&H,1300,yes
+NVIDIA GeForce RTX 5080 Founders Edition,B&H,1247,yes
+NVIDIA GeForce RTX 5080 Founders Edition,Newegg,1283,no
+NVIDIA GeForce RTX 5080 Founders Edition,Amazon,2700,yes
+ASUS TUF Gaming RTX 5080 OC,Newegg,2818,yes
+ASUS TUF Gaming RTX 5080 OC,Amazon,1389,yes
+ASUS TUF Gaming RTX 5080 OC,Micro Center,2400,yes
+NVIDIA GeForce RTX 5090 Founders Edition,Newegg,3299,yes
+NVIDIA GeForce RTX 5090 Founders Edition,Amazon,3530,yes
+NVIDIA GeForce RTX 5090 Founders Edition,Micro Center,4300,yes
+ASUS TUF Gaming RTX 5090 OC,Amazon,7400,yes
+ASUS TUF Gaming RTX 5090 OC,Micro Center,3499,yes
+ASUS TUF Gaming RTX 5090 OC,B&H,3569,yes
+ASUS ROG Astral RTX 5090 OC,Newegg,6250,yes
+ASUS ROG Astral RTX 5090 OC,Amazon,7000,yes
+ASUS ROG Astral RTX 5090 OC,Micro Center,5500,yes
+ASRock B850 Steel Legend WiFi,B&H,200,yes
+ASRock B850 Steel Legend WiFi,Newegg,207,yes
+ASRock B850 Steel Legend WiFi,Amazon,170,yes
+ASRock B850M Steel Legend WiFi,Newegg,227,yes
+ASRock B850M Steel Legend WiFi,Amazon,150,yes
+ASRock B850M Steel Legend WiFi,Micro Center,180,yes
+ASRock B850I Lightning WiFi,Micro Center,215,no
+ASRock B850I Lightning WiFi,B&H,209,no
+ASRock B850I Lightning WiFi,Newegg,225,yes
+ASUS TUF Gaming B850-Plus WiFi,Micro Center,209,yes
+ASUS TUF Gaming B850-Plus WiFi,B&H,229,yes
+ASUS TUF Gaming B850-Plus WiFi,Newegg,240,yes
+MSI MAG B850 Tomahawk Max WiFi II,Micro Center,260,yes
+MSI MAG B850 Tomahawk Max WiFi II,B&H,261,yes
+MSI MAG B850 Tomahawk Max WiFi II,Newegg,262,yes
+ASUS ROG Strix B850-A Gaming WiFi,Newegg,290,yes
+ASUS ROG Strix B850-A Gaming WiFi,Amazon,174,yes
+ASUS ROG Strix B850-A Gaming WiFi,Micro Center,173,yes
+ASUS ROG Strix B850-I Gaming WiFi,Newegg,353,no
+ASUS ROG Strix B850-I Gaming WiFi,Amazon,300,yes
+ASUS ROG Strix B850-I Gaming WiFi,Micro Center,299,no
+ASUS B850-Creator WiFi Neo,Micro Center,301,yes
+ASUS B850-Creator WiFi Neo,B&H,331,yes
+ASUS B850-Creator WiFi Neo,Newegg,480,yes
+Gigabyte X870E Aorus Pro ICE,B&H,403,yes
+Gigabyte X870E Aorus Pro ICE,Newegg,320,yes
+Gigabyte X870E Aorus Pro ICE,Amazon,309,yes
+Gigabyte X870E Aero X3D Wood,Newegg,450,yes
+Gigabyte X870E Aero X3D Wood,Amazon,451,yes
+Gigabyte X870E Aero X3D Wood,Micro Center,449,yes
+Gigabyte B860 Eagle WiFi6E,Amazon,150,no
+Gigabyte B860 Eagle WiFi6E,Micro Center,149,yes
+Gigabyte B860 Eagle WiFi6E,B&H,169,yes
+ASRock B860M Steel Legend WiFi,Amazon,140,no
+ASRock B860M Steel Legend WiFi,Micro Center,179,yes
+ASRock B860M Steel Legend WiFi,B&H,183,no
+Gigabyte B860 Aorus Elite WiFi7,Micro Center,219,yes
+Gigabyte B860 Aorus Elite WiFi7,B&H,226,yes
+Gigabyte B860 Aorus Elite WiFi7,Newegg,180,yes
+MSI MAG B860 Tomahawk WiFi,Amazon,247,yes
+MSI MAG B860 Tomahawk WiFi,Micro Center,227,yes
+MSI MAG B860 Tomahawk WiFi,B&H,234,yes
+Gigabyte B860I Aorus Pro,Amazon,269,yes
+Gigabyte B860I Aorus Pro,Micro Center,230,no
+Gigabyte B860I Aorus Pro,B&H,274,no
+MSI MAG Z890 Tomahawk WiFi II,Micro Center,230,yes
+MSI MAG Z890 Tomahawk WiFi II,B&H,231,yes
+MSI MAG Z890 Tomahawk WiFi II,Newegg,232,yes
+Kingston Fury Beast 16GB,Newegg,210,yes
+Kingston Fury Beast 16GB,Amazon,213,yes
+Kingston Fury Beast 16GB,Micro Center,209,yes
+Crucial Pro Overclocking 32GB,Newegg,498,yes
+Crucial Pro Overclocking 32GB,Amazon,538,yes
+Crucial Pro Overclocking 32GB,Micro Center,480,yes
+Corsair Vengeance RGB 32GB CL36,Newegg,580,yes
+Corsair Vengeance RGB 32GB CL36,Amazon,640,yes
+Corsair Vengeance RGB 32GB CL36,Micro Center,490,yes
+Kingston Fury Beast RGB 32GB,Amazon,500,yes
+Kingston Fury Beast RGB 32GB,Micro Center,530,yes
+Kingston Fury Beast RGB 32GB,B&H,520,yes
+TeamGroup T-Force Delta RGB 32GB,Micro Center,559,yes
+TeamGroup T-Force Delta RGB 32GB,B&H,660,yes
+TeamGroup T-Force Delta RGB 32GB,Newegg,570,yes
+G.Skill Flare X5 32GB,Newegg,680,yes
+G.Skill Flare X5 32GB,Amazon,540,yes
+G.Skill Flare X5 32GB,Micro Center,400,yes
+Corsair Vengeance 32GB CL30,Amazon,501,yes
+Corsair Vengeance 32GB CL30,Micro Center,651,yes
+Corsair Vengeance 32GB CL30,B&H,645,yes
+G.Skill Trident Z5 NeoX RGB 32GB,Amazon,570,yes
+G.Skill Trident Z5 NeoX RGB 32GB,Micro Center,630,yes
+G.Skill Trident Z5 NeoX RGB 32GB,B&H,629,yes
+Corsair Dominator Titanium RGB 32GB,Micro Center,689,yes
+Corsair Dominator Titanium RGB 32GB,B&H,710,no
+Corsair Dominator Titanium RGB 32GB,Newegg,730,yes
+Corsair Vengeance RGB 64GB,B&H,1179,yes
+Corsair Vengeance RGB 64GB,Newegg,1050,yes
+Corsair Vengeance RGB 64GB,Amazon,1040,yes
+G.Skill Trident Z5 Neo RGB 64GB,Newegg,1400,yes
+G.Skill Trident Z5 Neo RGB 64GB,Amazon,1090,yes
+G.Skill Trident Z5 Neo RGB 64GB,Micro Center,1199,yes
+Crucial P510 1TB,Micro Center,250,yes
+Crucial P510 1TB,B&H,109,yes
+Crucial P510 1TB,Newegg,179,yes
+SanDisk WD Blue SN5100 1TB,Newegg,138,yes
+SanDisk WD Blue SN5100 1TB,Amazon,180,yes
+SanDisk WD Blue SN5100 1TB,Micro Center,99,yes
+SanDisk WD_BLACK SN8100 1TB,B&H,179,yes
+SanDisk WD_BLACK SN8100 1TB,Newegg,260,no
+SanDisk WD_BLACK SN8100 1TB,Amazon,259,yes
+Samsung 9100 PRO 1TB,B&H,250,yes
+Samsung 9100 PRO 1TB,Newegg,251,yes
+Samsung 9100 PRO 1TB,Amazon,252,yes
+SanDisk WD_BLACK SN8100 2TB,Newegg,358,yes
+SanDisk WD_BLACK SN8100 2TB,Amazon,480,yes
+SanDisk WD_BLACK SN8100 2TB,Micro Center,460,no
+Crucial T710 2TB,Amazon,399,yes
+Crucial T710 2TB,Micro Center,450,yes
+Crucial T710 2TB,B&H,320,yes
+Kingston FURY Renegade G5 2TB,Micro Center,329,yes
+Kingston FURY Renegade G5 2TB,B&H,349,yes
+Kingston FURY Renegade G5 2TB,Newegg,620,yes
+SK hynix Platinum P51 2TB,B&H,370,yes
+SK hynix Platinum P51 2TB,Newegg,356,yes
+SK hynix Platinum P51 2TB,Amazon,339,yes
+Lexar NM1090 PRO 2TB,Amazon,370,yes
+Lexar NM1090 PRO 2TB,Micro Center,309,yes
+Lexar NM1090 PRO 2TB,B&H,371,no
+Samsung 9100 PRO w/ Heatsink 2TB,B&H,710,yes
+Samsung 9100 PRO w/ Heatsink 2TB,Newegg,499,yes
+Samsung 9100 PRO w/ Heatsink 2TB,Amazon,497,yes
+SanDisk WD_BLACK SN8100 4TB,Micro Center,1000,yes
+SanDisk WD_BLACK SN8100 4TB,B&H,899,yes
+SanDisk WD_BLACK SN8100 4TB,Newegg,692,no
+Crucial T710 4TB,B&H,726,yes
+Crucial T710 4TB,Newegg,762,yes
+Crucial T710 4TB,Amazon,745,yes
+Seagate BarraCuda 24TB,Micro Center,399,yes
+Seagate BarraCuda 24TB,B&H,407,yes
+Seagate BarraCuda 24TB,Newegg,1010,yes
+MSI MAG A650BN,Newegg,62,no
+MSI MAG A650BN,Amazon,61,yes
+MSI MAG A650BN,Micro Center,71,no
+Corsair RM750e ATX 3.1,Newegg,90,yes
+Corsair RM750e ATX 3.1,Amazon,91,yes
+Corsair RM750e ATX 3.1,Micro Center,92,yes
+Montech Century II 850W,Amazon,91,yes
+Montech Century II 850W,Micro Center,101,yes
+Montech Century II 850W,B&H,103,yes
+MSI MAG A850GL PCIE5,Amazon,105,no
+MSI MAG A850GL PCIE5,Micro Center,100,no
+MSI MAG A850GL PCIE5,B&H,116,yes
+Seasonic Focus GX-850 ATX 3.1,Amazon,160,yes
+Seasonic Focus GX-850 ATX 3.1,Micro Center,161,yes
+Seasonic Focus GX-850 ATX 3.1,B&H,110,yes
+Corsair RM850x ATX 3.1,Micro Center,140,yes
+Corsair RM850x ATX 3.1,B&H,170,yes
+Corsair RM850x ATX 3.1,Newegg,152,yes
+MSI MAG A1000GL PCIE5,B&H,150,yes
+MSI MAG A1000GL PCIE5,Newegg,138,yes
+MSI MAG A1000GL PCIE5,Amazon,135,yes
+ASRock Steel Legend SL-1000GW,Newegg,154,yes
+ASRock Steel Legend SL-1000GW,Amazon,95,yes
+ASRock Steel Legend SL-1000GW,Micro Center,170,yes
+Corsair RM1000e ATX 3.1,B&H,152,yes
+Corsair RM1000e ATX 3.1,Newegg,153,yes
+Corsair RM1000e ATX 3.1,Amazon,105,yes
+be quiet! Pure Power 13 M 1000W,B&H,141,yes
+be quiet! Pure Power 13 M 1000W,Newegg,142,yes
+be quiet! Pure Power 13 M 1000W,Amazon,143,no
+Corsair RM1000x ATX 3.1,Micro Center,170,yes
+Corsair RM1000x ATX 3.1,B&H,190,no
+Corsair RM1000x ATX 3.1,Newegg,191,yes
+Enermax PlatiGemini 1200W,Micro Center,271,yes
+Enermax PlatiGemini 1200W,B&H,261,yes
+Enermax PlatiGemini 1200W,Newegg,249,yes
+Seasonic PRIME TX-1600 Noctua Edition,Micro Center,609,yes
+Seasonic PRIME TX-1600 Noctua Edition,B&H,592,yes
+Seasonic PRIME TX-1600 Noctua Edition,Newegg,569,yes
+Cooler Master NR200P V3,Newegg,120,yes
+Cooler Master NR200P V3,Amazon,121,yes
+Cooler Master NR200P V3,Micro Center,150,yes
+NZXT H3 Flow,Newegg,90,yes
+NZXT H3 Flow,Amazon,91,no
+NZXT H3 Flow,Micro Center,70,yes
+Lian Li Lancool 207,Newegg,83,yes
+Lian Li Lancool 207,Amazon,84,no
+Lian Li Lancool 207,Micro Center,100,yes
+Lian Li Lancool 217,B&H,121,yes
+Lian Li Lancool 217,Newegg,122,yes
+Lian Li Lancool 217,Amazon,123,yes
+Corsair FRAME 4000D RS ARGB,Amazon,90,yes
+Corsair FRAME 4000D RS ARGB,Micro Center,125,yes
+Corsair FRAME 4000D RS ARGB,B&H,95,yes
+HYTE X50,Newegg,143,yes
+HYTE X50,Amazon,144,yes
+HYTE X50,Micro Center,150,yes
+Fractal Design Meshify 3,B&H,160,yes
+Fractal Design Meshify 3,Newegg,155,yes
+Fractal Design Meshify 3,Amazon,156,yes
+Cooler Master MF500,Amazon,130,yes
+Cooler Master MF500,Micro Center,113,yes
+Cooler Master MF500,B&H,112,yes
+Fractal Design Summit,Newegg,170,yes
+Fractal Design Summit,Amazon,171,yes
+Fractal Design Summit,Micro Center,169,yes
+Corsair FRAME 4500X,Amazon,122,yes
+Corsair FRAME 4500X,Micro Center,192,yes
+Corsair FRAME 4500X,B&H,152,yes
+NZXT H9 Flow (2025),Micro Center,101,yes
+NZXT H9 Flow (2025),B&H,91,yes
+NZXT H9 Flow (2025),Newegg,92,yes
+Thermalright Phantom Spirit 120 EVO,Newegg,66,yes
+Thermalright Phantom Spirit 120 EVO,Amazon,47,yes
+Thermalright Phantom Spirit 120 EVO,Micro Center,70,yes
+be quiet! Pure Rock Pro 3,Micro Center,45,no
+be quiet! Pure Rock Pro 3,B&H,40,yes
+be quiet! Pure Rock Pro 3,Newegg,41,yes
+Cooler Master Hyper 612 APEX,Micro Center,70,no
+Cooler Master Hyper 612 APEX,B&H,69,yes
+Cooler Master Hyper 612 APEX,Newegg,130,yes
+Thermalright Aqua Elite 240 V3,Amazon,45,no
+Thermalright Aqua Elite 240 V3,Micro Center,60,yes
+Thermalright Aqua Elite 240 V3,B&H,58,yes
+Arctic Liquid Freezer III Pro 240,Micro Center,112,yes
+Arctic Liquid Freezer III Pro 240,B&H,80,yes
+Arctic Liquid Freezer III Pro 240,Newegg,146,yes
+Arctic Liquid Freezer III Pro 360,Amazon,70,yes
+Arctic Liquid Freezer III Pro 360,Micro Center,120,yes
+Arctic Liquid Freezer III Pro 360,B&H,99,yes
+Arctic Liquid Freezer III Pro 420 A-RGB,B&H,133,yes
+Arctic Liquid Freezer III Pro 420 A-RGB,Newegg,137,yes
+Arctic Liquid Freezer III Pro 420 A-RGB,Amazon,90,yes
+Lian Li Galahad II Trinity SL-INF 360,Newegg,236,yes
+Lian Li Galahad II Trinity SL-INF 360,Amazon,172,yes
+Lian Li Galahad II Trinity SL-INF 360,Micro Center,173,yes
+NZXT Kraken Plus 360 RGB,B&H,219,yes
+NZXT Kraken Plus 360 RGB,Newegg,220,no
+NZXT Kraken Plus 360 RGB,Amazon,221,yes
+NZXT Kraken Elite 360 RGB (2025),Micro Center,270,yes
+NZXT Kraken Elite 360 RGB (2025),B&H,280,yes
+NZXT Kraken Elite 360 RGB (2025),Newegg,271,yes
+Arctic P12 Pro,B&H,9,yes
+Arctic P12 Pro,Newegg,10,yes
+Arctic P12 Pro,Amazon,6,yes
+Arctic P12 Pro A-RGB,Newegg,13,no
+Arctic P12 Pro A-RGB,Amazon,20,yes
+Arctic P12 Pro A-RGB,Micro Center,16,yes
+Arctic BioniX P12 A-RGB,Micro Center,40,no
+Arctic BioniX P12 A-RGB,B&H,15,yes
+Arctic BioniX P12 A-RGB,Newegg,16,yes
+ASUS ProArt PF120,Micro Center,31,yes
+ASUS ProArt PF120,B&H,30,yes
+ASUS ProArt PF120,Newegg,29,yes
+Noctua NF-A12x25 G2,Newegg,35,yes
+Noctua NF-A12x25 G2,Amazon,36,yes
+Noctua NF-A12x25 G2,Micro Center,40,yes
+Noctua NF-A14x25 G2,Micro Center,50,yes
+Noctua NF-A14x25 G2,B&H,46,yes
+Noctua NF-A14x25 G2,Newegg,45,yes
+Corsair RS120 ARGB (3-pack),Amazon,51,no
+Corsair RS120 ARGB (3-pack),Micro Center,60,yes
+Corsair RS120 ARGB (3-pack),B&H,52,no
+Lian Li UNI FAN SL Wireless 120 (3-pack),Micro Center,119,yes
+Lian Li UNI FAN SL Wireless 120 (3-pack),B&H,90,yes
+Lian Li UNI FAN SL Wireless 120 (3-pack),Newegg,80,yes
+Dell SE2726HG,Amazon,136,yes
+Dell SE2726HG,Micro Center,150,yes
+Dell SE2726HG,B&H,139,yes
+AOC Q27G4ZD,Micro Center,350,yes
+AOC Q27G4ZD,B&H,430,yes
+AOC Q27G4ZD,Newegg,429,yes
+Alienware AW2726DM,B&H,349,yes
+Alienware AW2726DM,Newegg,350,yes
+Alienware AW2726DM,Amazon,351,yes
+Gigabyte AORUS FO27Q3,Amazon,599,yes
+Gigabyte AORUS FO27Q3,Micro Center,600,no
+Gigabyte AORUS FO27Q3,B&H,400,no
+LG UltraGear 27GX790A,Amazon,570,no
+LG UltraGear 27GX790A,Micro Center,799,yes
+LG UltraGear 27GX790A,B&H,807,yes
+Alienware AW2725Q,Newegg,900,yes
+Alienware AW2725Q,Amazon,800,no
+Alienware AW2725Q,Micro Center,801,no
+MSI MPG 341CQPX QD-OLED,Amazon,864,yes
+MSI MPG 341CQPX QD-OLED,Micro Center,872,yes
+MSI MPG 341CQPX QD-OLED,B&H,800,yes
+ASUS ROG Swift PG27AQWP-W,Amazon,1099,yes
+ASUS ROG Swift PG27AQWP-W,Micro Center,1101,no
+ASUS ROG Swift PG27AQWP-W,B&H,1100,no
+ASUS ROG Swift PG27UCDM,Amazon,1089,yes
+ASUS ROG Swift PG27UCDM,Micro Center,1100,yes
+ASUS ROG Swift PG27UCDM,B&H,1101,yes
+LG UltraGear 45GX950A,B&H,1500,yes
+LG UltraGear 45GX950A,Newegg,1499,yes
+LG UltraGear 45GX950A,Amazon,1501,no

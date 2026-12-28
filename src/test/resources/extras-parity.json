@@ -1,0 +1,2538 @@
+{
+ "scenarios": [
+  {
+   "name": "prebuilt lists",
+   "ops": [
+    {
+     "op": "listPrebuilts"
+    },
+    {
+     "op": "listPrebuilts",
+     "filter": {
+      "useCase": "GAMING"
+     }
+    },
+    {
+     "op": "listPrebuilts",
+     "filter": {
+      "maxPrice": 1500
+     }
+    },
+    {
+     "op": "listPrebuilts",
+     "filter": {
+      "useCase": "GENERAL",
+      "maxPrice": 1000
+     }
+    },
+    {
+     "op": "listPrebuilts",
+     "filter": {
+      "useCase": "NOPE"
+     }
+    }
+   ],
+   "results": [
+    {
+     "op": "listPrebuilts",
+     "prebuilts": [
+      {
+       "name": "Starter G1",
+       "useCase": "GAMING",
+       "price": 1099,
+       "retailerName": "Newegg",
+       "productUrl": "https://www.newegg.com/p/pl?d=desktop%20computer%20gaming",
+       "tier": "ENTRY_LEVEL",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-5-7400f",
+         "quantity": 1
+        },
+        {
+         "partId": "p-gpu-geforce-rtx-5050-windforce-oc",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-b850m-steel-legend-wifi",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-fury-beast-16gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-wd-blue-sn5100-1tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-mag-a650bn",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-phantom-spirit-120-evo",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-lancool-207",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "name": "Sprint 5070",
+       "useCase": "GAMING",
+       "price": 1899,
+       "retailerName": "Micro Center",
+       "productUrl": "https://www.microcenter.com/search/search_results.aspx?Ntt=desktop%20computer%20gaming",
+       "tier": "MID_RANGE",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-5-9600",
+         "quantity": 1
+        },
+        {
+         "partId": "p-gpu-geforce-rtx-5070-founders-edition",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-b850-steel-legend-wifi",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-pro-overclocking-32gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-p510-1tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-rm750e-atx-3-1",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-pure-rock-pro-3",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-frame-4000d-rs-argb",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "name": "Apex X3D",
+       "useCase": "GAMING",
+       "price": 3449,
+       "retailerName": "Amazon",
+       "productUrl": "https://www.amazon.com/s?k=desktop%20computer%20gaming",
+       "tier": "ENTHUSIAST",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-7-9850x3d",
+         "quantity": 1
+        },
+        {
+         "partId": "p-gpu-geforce-rtx-5070-ti-ventus-3x-oc",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-mag-b850-tomahawk-max-wifi-ii",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-trident-z5-neox-rgb-32gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-wd-black-sn8100-2tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-rm850x-atx-3-1",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-liquid-freezer-iii-pro-360",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-meshify-3",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "name": "Titan 5090",
+       "useCase": "GAMING",
+       "price": 6949,
+       "retailerName": "Newegg",
+       "productUrl": "https://www.newegg.com/p/pl?d=desktop%20computer%20gaming",
+       "tier": "ENTHUSIAST",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-9-9950x3d",
+         "quantity": 1
+        },
+        {
+         "partId": "p-gpu-geforce-rtx-5090-founders-edition",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-x870e-aorus-pro-ice",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-trident-z5-neo-rgb-64gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-wd-black-sn8100-4tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-rm1000x-atx-3-1",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-galahad-ii-trinity-sl-inf-360",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-frame-4500x",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "name": "Studio 270",
+       "useCase": "WORKSTATION",
+       "price": 2799,
+       "retailerName": "B&H",
+       "productUrl": "https://www.bhphotovideo.com/c/search?q=desktop%20computer%20workstation",
+       "tier": "MID_RANGE",
+       "parts": [
+        {
+         "partId": "p-cpu-core-ultra-7-270k-plus",
+         "quantity": 1
+        },
+        {
+         "partId": "p-gpu-geforce-rtx-5060-ti-16gb-ventus-2x",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-mag-b860-tomahawk-wifi",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-vengeance-rgb-64gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-t710-2tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-focus-gx-850-atx-3-1",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-liquid-freezer-iii-pro-360",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-summit",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "name": "Render 9950",
+       "useCase": "WORKSTATION",
+       "price": 4649,
+       "retailerName": "B&H",
+       "productUrl": "https://www.bhphotovideo.com/c/search?q=desktop%20computer%20workstation",
+       "tier": "ENTHUSIAST",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-9-9950x3d2-dual-edition",
+         "quantity": 1
+        },
+        {
+         "partId": "p-gpu-geforce-rtx-5080-founders-edition",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-b850-creator-wifi-neo",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-trident-z5-neo-rgb-64gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-t710-4tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-rm1000x-atx-3-1",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-liquid-freezer-iii-pro-420-a-rgb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-h9-flow-2025",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "name": "Everyday R5",
+       "useCase": "GENERAL",
+       "price": 899,
+       "retailerName": "Amazon",
+       "productUrl": "https://www.amazon.com/s?k=desktop%20computer%20general",
+       "tier": "MID_RANGE",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-5-9600",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-b850m-steel-legend-wifi",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-fury-beast-16gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-wd-blue-sn5100-1tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-mag-a650bn",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-phantom-spirit-120-evo",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-h3-flow",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "name": "Home Office Pro",
+       "useCase": "GENERAL",
+       "price": 1299,
+       "retailerName": "Micro Center",
+       "productUrl": "https://www.microcenter.com/search/search_results.aspx?Ntt=desktop%20computer%20general",
+       "tier": "MID_RANGE",
+       "parts": [
+        {
+         "partId": "p-cpu-core-ultra-5-235",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-b860m-steel-legend-wifi",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-pro-overclocking-32gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-p510-1tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-rm750e-atx-3-1",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-pure-rock-pro-3",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-h3-flow",
+         "quantity": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "listPrebuilts",
+     "prebuilts": [
+      {
+       "name": "Starter G1",
+       "useCase": "GAMING",
+       "price": 1099,
+       "retailerName": "Newegg",
+       "productUrl": "https://www.newegg.com/p/pl?d=desktop%20computer%20gaming",
+       "tier": "ENTRY_LEVEL",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-5-7400f",
+         "quantity": 1
+        },
+        {
+         "partId": "p-gpu-geforce-rtx-5050-windforce-oc",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-b850m-steel-legend-wifi",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-fury-beast-16gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-wd-blue-sn5100-1tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-mag-a650bn",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-phantom-spirit-120-evo",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-lancool-207",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "name": "Sprint 5070",
+       "useCase": "GAMING",
+       "price": 1899,
+       "retailerName": "Micro Center",
+       "productUrl": "https://www.microcenter.com/search/search_results.aspx?Ntt=desktop%20computer%20gaming",
+       "tier": "MID_RANGE",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-5-9600",
+         "quantity": 1
+        },
+        {
+         "partId": "p-gpu-geforce-rtx-5070-founders-edition",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-b850-steel-legend-wifi",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-pro-overclocking-32gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-p510-1tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-rm750e-atx-3-1",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-pure-rock-pro-3",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-frame-4000d-rs-argb",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "name": "Apex X3D",
+       "useCase": "GAMING",
+       "price": 3449,
+       "retailerName": "Amazon",
+       "productUrl": "https://www.amazon.com/s?k=desktop%20computer%20gaming",
+       "tier": "ENTHUSIAST",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-7-9850x3d",
+         "quantity": 1
+        },
+        {
+         "partId": "p-gpu-geforce-rtx-5070-ti-ventus-3x-oc",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-mag-b850-tomahawk-max-wifi-ii",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-trident-z5-neox-rgb-32gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-wd-black-sn8100-2tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-rm850x-atx-3-1",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-liquid-freezer-iii-pro-360",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-meshify-3",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "name": "Titan 5090",
+       "useCase": "GAMING",
+       "price": 6949,
+       "retailerName": "Newegg",
+       "productUrl": "https://www.newegg.com/p/pl?d=desktop%20computer%20gaming",
+       "tier": "ENTHUSIAST",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-9-9950x3d",
+         "quantity": 1
+        },
+        {
+         "partId": "p-gpu-geforce-rtx-5090-founders-edition",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-x870e-aorus-pro-ice",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-trident-z5-neo-rgb-64gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-wd-black-sn8100-4tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-rm1000x-atx-3-1",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-galahad-ii-trinity-sl-inf-360",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-frame-4500x",
+         "quantity": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "listPrebuilts",
+     "prebuilts": [
+      {
+       "name": "Starter G1",
+       "useCase": "GAMING",
+       "price": 1099,
+       "retailerName": "Newegg",
+       "productUrl": "https://www.newegg.com/p/pl?d=desktop%20computer%20gaming",
+       "tier": "ENTRY_LEVEL",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-5-7400f",
+         "quantity": 1
+        },
+        {
+         "partId": "p-gpu-geforce-rtx-5050-windforce-oc",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-b850m-steel-legend-wifi",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-fury-beast-16gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-wd-blue-sn5100-1tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-mag-a650bn",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-phantom-spirit-120-evo",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-lancool-207",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "name": "Everyday R5",
+       "useCase": "GENERAL",
+       "price": 899,
+       "retailerName": "Amazon",
+       "productUrl": "https://www.amazon.com/s?k=desktop%20computer%20general",
+       "tier": "MID_RANGE",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-5-9600",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-b850m-steel-legend-wifi",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-fury-beast-16gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-wd-blue-sn5100-1tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-mag-a650bn",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-phantom-spirit-120-evo",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-h3-flow",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "name": "Home Office Pro",
+       "useCase": "GENERAL",
+       "price": 1299,
+       "retailerName": "Micro Center",
+       "productUrl": "https://www.microcenter.com/search/search_results.aspx?Ntt=desktop%20computer%20general",
+       "tier": "MID_RANGE",
+       "parts": [
+        {
+         "partId": "p-cpu-core-ultra-5-235",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-b860m-steel-legend-wifi",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-pro-overclocking-32gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-p510-1tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-rm750e-atx-3-1",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-pure-rock-pro-3",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-h3-flow",
+         "quantity": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "listPrebuilts",
+     "prebuilts": [
+      {
+       "name": "Everyday R5",
+       "useCase": "GENERAL",
+       "price": 899,
+       "retailerName": "Amazon",
+       "productUrl": "https://www.amazon.com/s?k=desktop%20computer%20general",
+       "tier": "MID_RANGE",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-5-9600",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-b850m-steel-legend-wifi",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-fury-beast-16gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-wd-blue-sn5100-1tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-mag-a650bn",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-phantom-spirit-120-evo",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-h3-flow",
+         "quantity": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "op": "listPrebuilts",
+     "prebuilts": []
+    }
+   ]
+  },
+  {
+   "name": "prebuilt detail",
+   "ops": [
+    {
+     "op": "getPrebuilt",
+     "name": "Starter G1"
+    },
+    {
+     "op": "getPrebuilt",
+     "name": "Sprint 5070"
+    },
+    {
+     "op": "getPrebuilt",
+     "name": "Apex X3D"
+    },
+    {
+     "op": "getPrebuilt",
+     "name": "Titan 5090"
+    },
+    {
+     "op": "getPrebuilt",
+     "name": "Studio 270"
+    },
+    {
+     "op": "getPrebuilt",
+     "name": "Render 9950"
+    },
+    {
+     "op": "getPrebuilt",
+     "name": "Everyday R5"
+    },
+    {
+     "op": "getPrebuilt",
+     "name": "Home Office Pro"
+    },
+    {
+     "op": "getPrebuilt",
+     "name": null
+    }
+   ],
+   "results": [
+    {
+     "op": "getPrebuilt",
+     "prebuilt": {
+      "name": "Starter G1",
+      "useCase": "GAMING",
+      "price": 1099,
+      "retailerName": "Newegg",
+      "productUrl": "https://www.newegg.com/p/pl?d=desktop%20computer%20gaming",
+      "tier": "ENTRY_LEVEL",
+      "parts": [
+       {
+        "partId": "p-cpu-ryzen-5-7400f",
+        "quantity": 1
+       },
+       {
+        "partId": "p-gpu-geforce-rtx-5050-windforce-oc",
+        "quantity": 1
+       },
+       {
+        "partId": "p-motherboard-b850m-steel-legend-wifi",
+        "quantity": 1
+       },
+       {
+        "partId": "p-ram-fury-beast-16gb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-storage-wd-blue-sn5100-1tb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-psu-mag-a650bn",
+        "quantity": 1
+       },
+       {
+        "partId": "p-cooler-phantom-spirit-120-evo",
+        "quantity": 1
+       },
+       {
+        "partId": "p-case-lancool-207",
+        "quantity": 1
+       }
+      ]
+     }
+    },
+    {
+     "op": "getPrebuilt",
+     "prebuilt": {
+      "name": "Sprint 5070",
+      "useCase": "GAMING",
+      "price": 1899,
+      "retailerName": "Micro Center",
+      "productUrl": "https://www.microcenter.com/search/search_results.aspx?Ntt=desktop%20computer%20gaming",
+      "tier": "MID_RANGE",
+      "parts": [
+       {
+        "partId": "p-cpu-ryzen-5-9600",
+        "quantity": 1
+       },
+       {
+        "partId": "p-gpu-geforce-rtx-5070-founders-edition",
+        "quantity": 1
+       },
+       {
+        "partId": "p-motherboard-b850-steel-legend-wifi",
+        "quantity": 1
+       },
+       {
+        "partId": "p-ram-pro-overclocking-32gb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-storage-p510-1tb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-psu-rm750e-atx-3-1",
+        "quantity": 1
+       },
+       {
+        "partId": "p-cooler-pure-rock-pro-3",
+        "quantity": 1
+       },
+       {
+        "partId": "p-case-frame-4000d-rs-argb",
+        "quantity": 1
+       }
+      ]
+     }
+    },
+    {
+     "op": "getPrebuilt",
+     "prebuilt": {
+      "name": "Apex X3D",
+      "useCase": "GAMING",
+      "price": 3449,
+      "retailerName": "Amazon",
+      "productUrl": "https://www.amazon.com/s?k=desktop%20computer%20gaming",
+      "tier": "ENTHUSIAST",
+      "parts": [
+       {
+        "partId": "p-cpu-ryzen-7-9850x3d",
+        "quantity": 1
+       },
+       {
+        "partId": "p-gpu-geforce-rtx-5070-ti-ventus-3x-oc",
+        "quantity": 1
+       },
+       {
+        "partId": "p-motherboard-mag-b850-tomahawk-max-wifi-ii",
+        "quantity": 1
+       },
+       {
+        "partId": "p-ram-trident-z5-neox-rgb-32gb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-storage-wd-black-sn8100-2tb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-psu-rm850x-atx-3-1",
+        "quantity": 1
+       },
+       {
+        "partId": "p-cooler-liquid-freezer-iii-pro-360",
+        "quantity": 1
+       },
+       {
+        "partId": "p-case-meshify-3",
+        "quantity": 1
+       }
+      ]
+     }
+    },
+    {
+     "op": "getPrebuilt",
+     "prebuilt": {
+      "name": "Titan 5090",
+      "useCase": "GAMING",
+      "price": 6949,
+      "retailerName": "Newegg",
+      "productUrl": "https://www.newegg.com/p/pl?d=desktop%20computer%20gaming",
+      "tier": "ENTHUSIAST",
+      "parts": [
+       {
+        "partId": "p-cpu-ryzen-9-9950x3d",
+        "quantity": 1
+       },
+       {
+        "partId": "p-gpu-geforce-rtx-5090-founders-edition",
+        "quantity": 1
+       },
+       {
+        "partId": "p-motherboard-x870e-aorus-pro-ice",
+        "quantity": 1
+       },
+       {
+        "partId": "p-ram-trident-z5-neo-rgb-64gb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-storage-wd-black-sn8100-4tb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-psu-rm1000x-atx-3-1",
+        "quantity": 1
+       },
+       {
+        "partId": "p-cooler-galahad-ii-trinity-sl-inf-360",
+        "quantity": 1
+       },
+       {
+        "partId": "p-case-frame-4500x",
+        "quantity": 1
+       }
+      ]
+     }
+    },
+    {
+     "op": "getPrebuilt",
+     "prebuilt": {
+      "name": "Studio 270",
+      "useCase": "WORKSTATION",
+      "price": 2799,
+      "retailerName": "B&H",
+      "productUrl": "https://www.bhphotovideo.com/c/search?q=desktop%20computer%20workstation",
+      "tier": "MID_RANGE",
+      "parts": [
+       {
+        "partId": "p-cpu-core-ultra-7-270k-plus",
+        "quantity": 1
+       },
+       {
+        "partId": "p-gpu-geforce-rtx-5060-ti-16gb-ventus-2x",
+        "quantity": 1
+       },
+       {
+        "partId": "p-motherboard-mag-b860-tomahawk-wifi",
+        "quantity": 1
+       },
+       {
+        "partId": "p-ram-vengeance-rgb-64gb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-storage-t710-2tb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-psu-focus-gx-850-atx-3-1",
+        "quantity": 1
+       },
+       {
+        "partId": "p-cooler-liquid-freezer-iii-pro-360",
+        "quantity": 1
+       },
+       {
+        "partId": "p-case-summit",
+        "quantity": 1
+       }
+      ]
+     }
+    },
+    {
+     "op": "getPrebuilt",
+     "prebuilt": {
+      "name": "Render 9950",
+      "useCase": "WORKSTATION",
+      "price": 4649,
+      "retailerName": "B&H",
+      "productUrl": "https://www.bhphotovideo.com/c/search?q=desktop%20computer%20workstation",
+      "tier": "ENTHUSIAST",
+      "parts": [
+       {
+        "partId": "p-cpu-ryzen-9-9950x3d2-dual-edition",
+        "quantity": 1
+       },
+       {
+        "partId": "p-gpu-geforce-rtx-5080-founders-edition",
+        "quantity": 1
+       },
+       {
+        "partId": "p-motherboard-b850-creator-wifi-neo",
+        "quantity": 1
+       },
+       {
+        "partId": "p-ram-trident-z5-neo-rgb-64gb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-storage-t710-4tb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-psu-rm1000x-atx-3-1",
+        "quantity": 1
+       },
+       {
+        "partId": "p-cooler-liquid-freezer-iii-pro-420-a-rgb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-case-h9-flow-2025",
+        "quantity": 1
+       }
+      ]
+     }
+    },
+    {
+     "op": "getPrebuilt",
+     "prebuilt": {
+      "name": "Everyday R5",
+      "useCase": "GENERAL",
+      "price": 899,
+      "retailerName": "Amazon",
+      "productUrl": "https://www.amazon.com/s?k=desktop%20computer%20general",
+      "tier": "MID_RANGE",
+      "parts": [
+       {
+        "partId": "p-cpu-ryzen-5-9600",
+        "quantity": 1
+       },
+       {
+        "partId": "p-motherboard-b850m-steel-legend-wifi",
+        "quantity": 1
+       },
+       {
+        "partId": "p-ram-fury-beast-16gb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-storage-wd-blue-sn5100-1tb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-psu-mag-a650bn",
+        "quantity": 1
+       },
+       {
+        "partId": "p-cooler-phantom-spirit-120-evo",
+        "quantity": 1
+       },
+       {
+        "partId": "p-case-h3-flow",
+        "quantity": 1
+       }
+      ]
+     }
+    },
+    {
+     "op": "getPrebuilt",
+     "prebuilt": {
+      "name": "Home Office Pro",
+      "useCase": "GENERAL",
+      "price": 1299,
+      "retailerName": "Micro Center",
+      "productUrl": "https://www.microcenter.com/search/search_results.aspx?Ntt=desktop%20computer%20general",
+      "tier": "MID_RANGE",
+      "parts": [
+       {
+        "partId": "p-cpu-core-ultra-5-235",
+        "quantity": 1
+       },
+       {
+        "partId": "p-motherboard-b860m-steel-legend-wifi",
+        "quantity": 1
+       },
+       {
+        "partId": "p-ram-pro-overclocking-32gb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-storage-p510-1tb",
+        "quantity": 1
+       },
+       {
+        "partId": "p-psu-rm750e-atx-3-1",
+        "quantity": 1
+       },
+       {
+        "partId": "p-cooler-pure-rock-pro-3",
+        "quantity": 1
+       },
+       {
+        "partId": "p-case-h3-flow",
+        "quantity": 1
+       }
+      ]
+     }
+    },
+    {
+     "op": "getPrebuilt",
+     "error": {
+      "status": 404,
+      "code": "NOT_FOUND",
+      "message": "That prebuilt no longer exists."
+     }
+    }
+   ]
+  },
+  {
+   "name": "compare",
+   "ops": [
+    {
+     "op": "comparePrebuilts",
+     "names": [
+      "Starter G1"
+     ]
+    },
+    {
+     "op": "comparePrebuilts",
+     "names": []
+    },
+    {
+     "op": "comparePrebuilts",
+     "names": [
+      "Starter G1",
+      "Nope"
+     ]
+    },
+    {
+     "op": "comparePrebuilts",
+     "names": [
+      "Apex X3D",
+      "Titan 5090",
+      "Nope"
+     ]
+    }
+   ],
+   "results": [
+    {
+     "op": "comparePrebuilts",
+     "error": {
+      "status": 422,
+      "code": "NEED_TWO",
+      "message": "Choose at least two prebuilts to compare."
+     }
+    },
+    {
+     "op": "comparePrebuilts",
+     "error": {
+      "status": 422,
+      "code": "NEED_TWO",
+      "message": "Choose at least two prebuilts to compare."
+     }
+    },
+    {
+     "op": "comparePrebuilts",
+     "error": {
+      "status": 422,
+      "code": "NEED_TWO",
+      "message": "Choose at least two prebuilts to compare."
+     }
+    },
+    {
+     "op": "comparePrebuilts",
+     "prebuilts": [
+      {
+       "name": "Apex X3D",
+       "useCase": "GAMING",
+       "price": 3449,
+       "retailerName": "Amazon",
+       "productUrl": "https://www.amazon.com/s?k=desktop%20computer%20gaming",
+       "tier": "ENTHUSIAST",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-7-9850x3d",
+         "quantity": 1
+        },
+        {
+         "partId": "p-gpu-geforce-rtx-5070-ti-ventus-3x-oc",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-mag-b850-tomahawk-max-wifi-ii",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-trident-z5-neox-rgb-32gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-wd-black-sn8100-2tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-rm850x-atx-3-1",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-liquid-freezer-iii-pro-360",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-meshify-3",
+         "quantity": 1
+        }
+       ]
+      },
+      {
+       "name": "Titan 5090",
+       "useCase": "GAMING",
+       "price": 6949,
+       "retailerName": "Newegg",
+       "productUrl": "https://www.newegg.com/p/pl?d=desktop%20computer%20gaming",
+       "tier": "ENTHUSIAST",
+       "parts": [
+        {
+         "partId": "p-cpu-ryzen-9-9950x3d",
+         "quantity": 1
+        },
+        {
+         "partId": "p-gpu-geforce-rtx-5090-founders-edition",
+         "quantity": 1
+        },
+        {
+         "partId": "p-motherboard-x870e-aorus-pro-ice",
+         "quantity": 1
+        },
+        {
+         "partId": "p-ram-trident-z5-neo-rgb-64gb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-storage-wd-black-sn8100-4tb",
+         "quantity": 1
+        },
+        {
+         "partId": "p-psu-rm1000x-atx-3-1",
+         "quantity": 1
+        },
+        {
+         "partId": "p-cooler-galahad-ii-trinity-sl-inf-360",
+         "quantity": 1
+        },
+        {
+         "partId": "p-case-frame-4500x",
+         "quantity": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "prebuilt in the cart",
+   "ops": [
+    {
+     "op": "cartAddPrebuilt",
+     "name": "Sprint 5070"
+    },
+    {
+     "op": "cartAddPrebuilt",
+     "name": "Sprint 5070"
+    },
+    {
+     "op": "cartQty",
+     "idx": 0,
+     "quantity": 1
+    },
+    {
+     "op": "cartQty",
+     "idx": 0,
+     "quantity": 0
+    },
+    {
+     "op": "getCart"
+    }
+   ],
+   "results": [
+    {
+     "op": "cartAddPrebuilt",
+     "cart": {
+      "itemCount": 1,
+      "subtotal": 1899,
+      "tier": null,
+      "hasParts": false,
+      "issueTypes": [],
+      "items": [
+       {
+        "kind": "PREBUILT",
+        "name": "Sprint 5070",
+        "quantity": 1,
+        "unitPrice": 1899,
+        "lineTotal": 1899,
+        "retailerName": "Micro Center"
+       }
+      ]
+     }
+    },
+    {
+     "op": "cartAddPrebuilt",
+     "cart": {
+      "itemCount": 2,
+      "subtotal": 3798,
+      "tier": null,
+      "hasParts": false,
+      "issueTypes": [],
+      "items": [
+       {
+        "kind": "PREBUILT",
+        "name": "Sprint 5070",
+        "quantity": 2,
+        "unitPrice": 1899,
+        "lineTotal": 3798,
+        "retailerName": "Micro Center"
+       }
+      ]
+     }
+    },
+    {
+     "op": "cartQty",
+     "cart": {
+      "itemCount": 1,
+      "subtotal": 1899,
+      "tier": null,
+      "hasParts": false,
+      "issueTypes": [],
+      "items": [
+       {
+        "kind": "PREBUILT",
+        "name": "Sprint 5070",
+        "quantity": 1,
+        "unitPrice": 1899,
+        "lineTotal": 1899,
+        "retailerName": "Micro Center"
+       }
+      ]
+     }
+    },
+    {
+     "op": "cartQty",
+     "cart": {
+      "itemCount": 0,
+      "subtotal": 0,
+      "tier": null,
+      "hasParts": false,
+      "issueTypes": [],
+      "items": []
+     }
+    },
+    {
+     "op": "getCart",
+     "cart": {
+      "itemCount": 0,
+      "subtotal": 0,
+      "tier": null,
+      "hasParts": false,
+      "issueTypes": [],
+      "items": []
+     }
+    }
+   ]
+  },
+  {
+   "name": "prebuilts and parts together",
+   "ops": [
+    {
+     "op": "cartAdd",
+     "partId": "p-cpu-ryzen-5-7400f",
+     "listingIdx": 0,
+     "quantity": 1
+    },
+    {
+     "op": "cartAddPrebuilt",
+     "name": "Everyday R5"
+    },
+    {
+     "op": "cartAdd",
+     "partId": "p-gpu-arc-b570-challenger",
+     "listingIdx": 1,
+     "quantity": 2
+    },
+    {
+     "op": "getCart"
+    },
+    {
+     "op": "cartRemove",
+     "idx": 1
+    }
+   ],
+   "results": [
+    {
+     "op": "cartAdd",
+     "cart": {
+      "itemCount": 1,
+      "subtotal": 119,
+      "tier": "MID_RANGE",
+      "hasParts": true,
+      "issueTypes": [],
+      "items": [
+       {
+        "kind": "PART",
+        "partId": "p-cpu-ryzen-5-7400f",
+        "quantity": 1,
+        "unitPrice": 119,
+        "lineTotal": 119,
+        "retailerName": "B&H"
+       }
+      ]
+     }
+    },
+    {
+     "op": "cartAddPrebuilt",
+     "cart": {
+      "itemCount": 2,
+      "subtotal": 1018,
+      "tier": "MID_RANGE",
+      "hasParts": true,
+      "issueTypes": [],
+      "items": [
+       {
+        "kind": "PART",
+        "partId": "p-cpu-ryzen-5-7400f",
+        "quantity": 1,
+        "unitPrice": 119,
+        "lineTotal": 119,
+        "retailerName": "B&H"
+       },
+       {
+        "kind": "PREBUILT",
+        "name": "Everyday R5",
+        "quantity": 1,
+        "unitPrice": 899,
+        "lineTotal": 899,
+        "retailerName": "Amazon"
+       }
+      ]
+     }
+    },
+    {
+     "op": "cartAdd",
+     "cart": {
+      "itemCount": 4,
+      "subtotal": 1476,
+      "tier": "ENTRY_LEVEL",
+      "hasParts": true,
+      "issueTypes": [],
+      "items": [
+       {
+        "kind": "PART",
+        "partId": "p-cpu-ryzen-5-7400f",
+        "quantity": 1,
+        "unitPrice": 119,
+        "lineTotal": 119,
+        "retailerName": "B&H"
+       },
+       {
+        "kind": "PREBUILT",
+        "name": "Everyday R5",
+        "quantity": 1,
+        "unitPrice": 899,
+        "lineTotal": 899,
+        "retailerName": "Amazon"
+       },
+       {
+        "kind": "PART",
+        "partId": "p-gpu-arc-b570-challenger",
+        "quantity": 2,
+        "unitPrice": 229,
+        "lineTotal": 458,
+        "retailerName": "B&H"
+       }
+      ]
+     }
+    },
+    {
+     "op": "getCart",
+     "cart": {
+      "itemCount": 4,
+      "subtotal": 1476,
+      "tier": "ENTRY_LEVEL",
+      "hasParts": true,
+      "issueTypes": [],
+      "items": [
+       {
+        "kind": "PART",
+        "partId": "p-cpu-ryzen-5-7400f",
+        "quantity": 1,
+        "unitPrice": 119,
+        "lineTotal": 119,
+        "retailerName": "B&H"
+       },
+       {
+        "kind": "PREBUILT",
+        "name": "Everyday R5",
+        "quantity": 1,
+        "unitPrice": 899,
+        "lineTotal": 899,
+        "retailerName": "Amazon"
+       },
+       {
+        "kind": "PART",
+        "partId": "p-gpu-arc-b570-challenger",
+        "quantity": 2,
+        "unitPrice": 229,
+        "lineTotal": 458,
+        "retailerName": "B&H"
+       }
+      ]
+     }
+    },
+    {
+     "op": "cartRemove",
+     "cart": {
+      "itemCount": 3,
+      "subtotal": 577,
+      "tier": "ENTRY_LEVEL",
+      "hasParts": true,
+      "issueTypes": [],
+      "items": [
+       {
+        "kind": "PART",
+        "partId": "p-cpu-ryzen-5-7400f",
+        "quantity": 1,
+        "unitPrice": 119,
+        "lineTotal": 119,
+        "retailerName": "B&H"
+       },
+       {
+        "kind": "PART",
+        "partId": "p-gpu-arc-b570-challenger",
+        "quantity": 2,
+        "unitPrice": 229,
+        "lineTotal": 458,
+        "retailerName": "B&H"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "prebuilt only cart has no parts",
+   "ops": [
+    {
+     "op": "cartAddPrebuilt",
+     "name": "Titan 5090"
+    },
+    {
+     "op": "getCart"
+    }
+   ],
+   "results": [
+    {
+     "op": "cartAddPrebuilt",
+     "cart": {
+      "itemCount": 1,
+      "subtotal": 6949,
+      "tier": null,
+      "hasParts": false,
+      "issueTypes": [],
+      "items": [
+       {
+        "kind": "PREBUILT",
+        "name": "Titan 5090",
+        "quantity": 1,
+        "unitPrice": 6949,
+        "lineTotal": 6949,
+        "retailerName": "Newegg"
+       }
+      ]
+     }
+    },
+    {
+     "op": "getCart",
+     "cart": {
+      "itemCount": 1,
+      "subtotal": 6949,
+      "tier": null,
+      "hasParts": false,
+      "issueTypes": [],
+      "items": [
+       {
+        "kind": "PREBUILT",
+        "name": "Titan 5090",
+        "quantity": 1,
+        "unitPrice": 6949,
+        "lineTotal": 6949,
+        "retailerName": "Newegg"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "checkout with a prebuilt",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "cartAddPrebuilt",
+     "name": "Apex X3D"
+    },
+    {
+     "op": "cartAdd",
+     "partId": "p-monitor-se2726hg",
+     "listingIdx": 0,
+     "quantity": 1
+    },
+    {
+     "op": "checkout"
+    },
+    {
+     "op": "redirect",
+     "idx": 0
+    },
+    {
+     "op": "redirect",
+     "idx": 1
+    },
+    {
+     "op": "getCart"
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "ok": true
+    },
+    {
+     "op": "cartAddPrebuilt",
+     "cart": {
+      "itemCount": 1,
+      "subtotal": 3449,
+      "tier": null,
+      "hasParts": false,
+      "issueTypes": [],
+      "items": [
+       {
+        "kind": "PREBUILT",
+        "name": "Apex X3D",
+        "quantity": 1,
+        "unitPrice": 3449,
+        "lineTotal": 3449,
+        "retailerName": "Amazon"
+       }
+      ]
+     }
+    },
+    {
+     "op": "cartAdd",
+     "cart": {
+      "itemCount": 2,
+      "subtotal": 3585,
+      "tier": null,
+      "hasParts": true,
+      "issueTypes": [],
+      "items": [
+       {
+        "kind": "PREBUILT",
+        "name": "Apex X3D",
+        "quantity": 1,
+        "unitPrice": 3449,
+        "lineTotal": 3449,
+        "retailerName": "Amazon"
+       },
+       {
+        "kind": "PART",
+        "partId": "p-monitor-se2726hg",
+        "quantity": 1,
+        "unitPrice": 136,
+        "lineTotal": 136,
+        "retailerName": "Amazon"
+       }
+      ]
+     }
+    },
+    {
+     "op": "checkout",
+     "order": {
+      "status": "PLACED",
+      "total": 3585,
+      "items": [
+       {
+        "name": "Apex X3D",
+        "unitPrice": 3449,
+        "quantity": 1,
+        "lineTotal": 3449,
+        "retailerName": "Amazon",
+        "retailerUrl": "https://www.amazon.com/s?k=desktop%20computer%20gaming",
+        "isPrebuilt": true,
+        "redirected": false
+       },
+       {
+        "name": "Dell SE2726HG",
+        "unitPrice": 136,
+        "quantity": 1,
+        "lineTotal": 136,
+        "retailerName": "Amazon",
+        "retailerUrl": "https://www.amazon.com/s?k=Dell%20SE2726HG",
+        "isPrebuilt": false,
+        "redirected": false
+       }
+      ]
+     }
+    },
+    {
+     "op": "redirect",
+     "order": {
+      "status": "PLACED",
+      "total": 3585,
+      "items": [
+       {
+        "name": "Apex X3D",
+        "unitPrice": 3449,
+        "quantity": 1,
+        "lineTotal": 3449,
+        "retailerName": "Amazon",
+        "retailerUrl": "https://www.amazon.com/s?k=desktop%20computer%20gaming",
+        "isPrebuilt": true,
+        "redirected": true
+       },
+       {
+        "name": "Dell SE2726HG",
+        "unitPrice": 136,
+        "quantity": 1,
+        "lineTotal": 136,
+        "retailerName": "Amazon",
+        "retailerUrl": "https://www.amazon.com/s?k=Dell%20SE2726HG",
+        "isPrebuilt": false,
+        "redirected": false
+       }
+      ]
+     }
+    },
+    {
+     "op": "redirect",
+     "order": {
+      "status": "REDIRECTED",
+      "total": 3585,
+      "items": [
+       {
+        "name": "Apex X3D",
+        "unitPrice": 3449,
+        "quantity": 1,
+        "lineTotal": 3449,
+        "retailerName": "Amazon",
+        "retailerUrl": "https://www.amazon.com/s?k=desktop%20computer%20gaming",
+        "isPrebuilt": true,
+        "redirected": true
+       },
+       {
+        "name": "Dell SE2726HG",
+        "unitPrice": 136,
+        "quantity": 1,
+        "lineTotal": 136,
+        "retailerName": "Amazon",
+        "retailerUrl": "https://www.amazon.com/s?k=Dell%20SE2726HG",
+        "isPrebuilt": false,
+        "redirected": true
+       }
+      ]
+     }
+    },
+    {
+     "op": "getCart",
+     "cart": {
+      "itemCount": 0,
+      "subtotal": 0,
+      "tier": null,
+      "hasParts": false,
+      "issueTypes": [],
+      "items": []
+     }
+    }
+   ]
+  },
+  {
+   "name": "checkout prebuilt only as guest",
+   "ops": [
+    {
+     "op": "cartAddPrebuilt",
+     "name": "Studio 270"
+    },
+    {
+     "op": "checkout"
+    }
+   ],
+   "results": [
+    {
+     "op": "cartAddPrebuilt",
+     "cart": {
+      "itemCount": 1,
+      "subtotal": 2799,
+      "tier": null,
+      "hasParts": false,
+      "issueTypes": [],
+      "items": [
+       {
+        "kind": "PREBUILT",
+        "name": "Studio 270",
+        "quantity": 1,
+        "unitPrice": 2799,
+        "lineTotal": 2799,
+        "retailerName": "B&H"
+       }
+      ]
+     }
+    },
+    {
+     "op": "checkout",
+     "error": {
+      "status": 401,
+      "code": "SIGN_IN_REQUIRED",
+      "message": "Sign in to do that."
+     }
+    }
+   ]
+  },
+  {
+   "name": "search",
+   "ops": [
+    {
+     "op": "search",
+     "q": "ryzen"
+    },
+    {
+     "op": "search",
+     "q": "RTX"
+    },
+    {
+     "op": "search",
+     "q": "  amd "
+    },
+    {
+     "op": "search",
+     "q": "gpu"
+    },
+    {
+     "op": "search",
+     "q": "graphics"
+    },
+    {
+     "op": "search",
+     "q": "memory"
+    },
+    {
+     "op": "search",
+     "q": "g1"
+    },
+    {
+     "op": "search",
+     "q": "gaming"
+    },
+    {
+     "op": "search",
+     "q": "x3d"
+    },
+    {
+     "op": "search",
+     "q": "battle"
+    },
+    {
+     "op": "search",
+     "q": "shoebox"
+    },
+    {
+     "op": "search",
+     "q": "user"
+    },
+    {
+     "op": "search",
+     "q": "zzz"
+    },
+    {
+     "op": "search",
+     "q": ""
+    },
+    {
+     "op": "search",
+     "q": "   "
+    },
+    {
+     "op": "search",
+     "q": "a"
+    },
+    {
+     "op": "search",
+     "q": "msi"
+    },
+    {
+     "op": "search",
+     "q": "case"
+    },
+    {
+     "op": "search",
+     "q": "wd_black"
+    }
+   ],
+   "results": [
+    {
+     "op": "search",
+     "search": {
+      "parts": [
+       "p-cpu-ryzen-5-7400f",
+       "p-cpu-ryzen-5-9500f",
+       "p-cpu-ryzen-5-9600",
+       "p-cpu-ryzen-7-9700f",
+       "p-cpu-ryzen-7-9850x3d",
+       "p-cpu-ryzen-9-9900x3d",
+       "p-cpu-ryzen-9-9950x3d",
+       "p-cpu-ryzen-9-9950x3d2-dual-edition"
+      ],
+      "brands": [],
+      "prebuilts": [
+       "Starter G1",
+       "Sprint 5070",
+       "Apex X3D",
+       "Titan 5090",
+       "Render 9950",
+       "Everyday R5"
+      ],
+      "posts": []
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [
+       "p-gpu-geforce-rtx-5050-windforce-oc",
+       "p-gpu-geforce-rtx-5060-dual-oc",
+       "p-gpu-geforce-rtx-5060-ti-8gb-ventus-2x",
+       "p-gpu-geforce-rtx-5060-ti-16gb-ventus-2x",
+       "p-gpu-geforce-rtx-5070-founders-edition",
+       "p-gpu-geforce-rtx-5070-prime-oc",
+       "p-gpu-geforce-rtx-5070-ti-ventus-3x-oc",
+       "p-gpu-geforce-rtx-5080-founders-edition",
+       "p-gpu-tuf-gaming-rtx-5080-oc",
+       "p-gpu-geforce-rtx-5090-founders-edition",
+       "p-gpu-tuf-gaming-rtx-5090-oc",
+       "p-gpu-rog-astral-rtx-5090-oc"
+      ],
+      "brands": [],
+      "prebuilts": [
+       "Starter G1",
+       "Sprint 5070",
+       "Apex X3D",
+       "Titan 5090",
+       "Studio 270",
+       "Render 9950"
+      ],
+      "posts": []
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [
+       "p-cpu-ryzen-5-7400f",
+       "p-cpu-ryzen-5-9500f",
+       "p-cpu-ryzen-5-9600",
+       "p-cpu-ryzen-7-9700f",
+       "p-cpu-ryzen-7-9850x3d",
+       "p-cpu-ryzen-9-9900x3d",
+       "p-cpu-ryzen-9-9950x3d",
+       "p-cpu-ryzen-9-9950x3d2-dual-edition"
+      ],
+      "brands": [
+       "AMD"
+      ],
+      "prebuilts": [],
+      "posts": []
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [
+       "p-gpu-arc-b570-challenger",
+       "p-gpu-geforce-rtx-5050-windforce-oc",
+       "p-gpu-geforce-rtx-5060-dual-oc",
+       "p-gpu-geforce-rtx-5060-ti-8gb-ventus-2x",
+       "p-gpu-geforce-rtx-5060-ti-16gb-ventus-2x",
+       "p-gpu-radeon-rx-9060-xt-8gb-swift",
+       "p-gpu-radeon-rx-9060-xt-16gb-pulse",
+       "p-gpu-geforce-rtx-5070-founders-edition",
+       "p-gpu-geforce-rtx-5070-prime-oc",
+       "p-gpu-radeon-rx-9070-swift",
+       "p-gpu-radeon-rx-9070-xt-hellhound",
+       "p-gpu-radeon-rx-9070-xt-nitro",
+       "p-gpu-geforce-rtx-5070-ti-ventus-3x-oc",
+       "p-gpu-geforce-rtx-5080-founders-edition",
+       "p-gpu-tuf-gaming-rtx-5080-oc",
+       "p-gpu-geforce-rtx-5090-founders-edition",
+       "p-gpu-tuf-gaming-rtx-5090-oc",
+       "p-gpu-rog-astral-rtx-5090-oc"
+      ],
+      "brands": [],
+      "prebuilts": [],
+      "posts": []
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [],
+      "brands": [],
+      "prebuilts": [],
+      "posts": []
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [],
+      "brands": [],
+      "prebuilts": [],
+      "posts": []
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [],
+      "brands": [],
+      "prebuilts": [
+       "Starter G1"
+      ],
+      "posts": []
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [
+       "p-gpu-tuf-gaming-rtx-5080-oc",
+       "p-gpu-tuf-gaming-rtx-5090-oc",
+       "p-motherboard-tuf-gaming-b850-plus-wifi",
+       "p-motherboard-rog-strix-b850-a-gaming-wifi",
+       "p-motherboard-rog-strix-b850-i-gaming-wifi"
+      ],
+      "brands": [],
+      "prebuilts": [
+       "Starter G1",
+       "Sprint 5070",
+       "Apex X3D",
+       "Titan 5090"
+      ],
+      "posts": [
+       "A User's Build"
+      ]
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [
+       "p-cpu-ryzen-7-9850x3d",
+       "p-cpu-ryzen-9-9900x3d",
+       "p-cpu-ryzen-9-9950x3d",
+       "p-cpu-ryzen-9-9950x3d2-dual-edition",
+       "p-motherboard-x870e-aero-x3d-wood"
+      ],
+      "brands": [],
+      "prebuilts": [
+       "Apex X3D",
+       "Titan 5090",
+       "Render 9950"
+      ],
+      "posts": []
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [],
+      "brands": [],
+      "prebuilts": [],
+      "posts": [
+       "A User's Build"
+      ]
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [],
+      "brands": [],
+      "prebuilts": [],
+      "posts": [
+       "Shoebox 1440p"
+      ]
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [],
+      "brands": [],
+      "prebuilts": [],
+      "posts": [
+       "A User's Build"
+      ]
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [],
+      "brands": [],
+      "prebuilts": [],
+      "posts": []
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [],
+      "brands": [],
+      "prebuilts": [],
+      "posts": []
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [],
+      "brands": [],
+      "prebuilts": [],
+      "posts": []
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [
+       "p-cpu-ryzen-5-7400f",
+       "p-cpu-ryzen-5-9500f",
+       "p-cpu-ryzen-5-9600",
+       "p-cpu-ryzen-7-9700f",
+       "p-cpu-ryzen-7-9850x3d",
+       "p-cpu-ryzen-9-9900x3d",
+       "p-cpu-ryzen-9-9950x3d",
+       "p-cpu-ryzen-9-9950x3d2-dual-edition",
+       "p-cpu-core-ultra-5-225f",
+       "p-cpu-core-ultra-5-235",
+       "p-cpu-core-ultra-5-250k-plus",
+       "p-cpu-core-ultra-7-265f",
+       "p-cpu-core-ultra-7-270k-plus",
+       "p-cpu-core-ultra-9-285",
+       "p-gpu-arc-b570-challenger",
+       "p-gpu-geforce-rtx-5050-windforce-oc",
+       "p-gpu-geforce-rtx-5060-dual-oc",
+       "p-gpu-radeon-rx-9060-xt-8gb-swift",
+       "p-gpu-radeon-rx-9060-xt-16gb-pulse",
+       "p-gpu-geforce-rtx-5070-founders-edition",
+       "p-gpu-geforce-rtx-5070-prime-oc",
+       "p-gpu-radeon-rx-9070-swift",
+       "p-gpu-radeon-rx-9070-xt-hellhound",
+       "p-gpu-radeon-rx-9070-xt-nitro",
+       "p-gpu-geforce-rtx-5080-founders-edition",
+       "p-gpu-tuf-gaming-rtx-5080-oc",
+       "p-gpu-geforce-rtx-5090-founders-edition",
+       "p-gpu-tuf-gaming-rtx-5090-oc",
+       "p-gpu-rog-astral-rtx-5090-oc",
+       "p-motherboard-b850-steel-legend-wifi",
+       "p-motherboard-b850m-steel-legend-wifi",
+       "p-motherboard-b850i-lightning-wifi",
+       "p-motherboard-tuf-gaming-b850-plus-wifi",
+       "p-motherboard-mag-b850-tomahawk-max-wifi-ii",
+       "p-motherboard-rog-strix-b850-a-gaming-wifi",
+       "p-motherboard-rog-strix-b850-i-gaming-wifi",
+       "p-motherboard-b850-creator-wifi-neo",
+       "p-motherboard-x870e-aorus-pro-ice",
+       "p-motherboard-x870e-aero-x3d-wood",
+       "p-motherboard-b860-eagle-wifi6e",
+       "p-motherboard-b860m-steel-legend-wifi",
+       "p-motherboard-b860-aorus-elite-wifi7",
+       "p-motherboard-mag-b860-tomahawk-wifi",
+       "p-motherboard-b860i-aorus-pro",
+       "p-motherboard-mag-z890-tomahawk-wifi-ii",
+       "p-ram-fury-beast-16gb",
+       "p-ram-pro-overclocking-32gb",
+       "p-ram-vengeance-rgb-32gb-cl36",
+       "p-ram-fury-beast-rgb-32gb",
+       "p-ram-t-force-delta-rgb-32gb",
+       "p-ram-flare-x5-32gb",
+       "p-ram-vengeance-32gb-cl30",
+       "p-ram-trident-z5-neox-rgb-32gb",
+       "p-ram-dominator-titanium-rgb-32gb",
+       "p-ram-vengeance-rgb-64gb",
+       "p-ram-trident-z5-neo-rgb-64gb",
+       "p-storage-p510-1tb",
+       "p-storage-wd-blue-sn5100-1tb",
+       "p-storage-wd-black-sn8100-1tb",
+       "p-storage-9100-pro-1tb",
+       "p-storage-wd-black-sn8100-2tb",
+       "p-storage-t710-2tb",
+       "p-storage-fury-renegade-g5-2tb",
+       "p-storage-platinum-p51-2tb",
+       "p-storage-nm1090-pro-2tb",
+       "p-storage-9100-pro-w-heatsink-2tb",
+       "p-storage-wd-black-sn8100-4tb",
+       "p-storage-t710-4tb",
+       "p-storage-barracuda-24tb",
+       "p-psu-mag-a650bn",
+       "p-psu-rm750e-atx-3-1",
+       "p-psu-mag-a850gl-pcie5",
+       "p-psu-focus-gx-850-atx-3-1",
+       "p-psu-rm850x-atx-3-1",
+       "p-psu-mag-a1000gl-pcie5",
+       "p-psu-steel-legend-sl-1000gw",
+       "p-psu-rm1000e-atx-3-1",
+       "p-psu-rm1000x-atx-3-1",
+       "p-psu-platigemini-1200w",
+       "p-psu-prime-tx-1600-noctua-edition",
+       "p-case-nr200p-v3",
+       "p-case-h3-flow",
+       "p-case-lancool-207",
+       "p-case-lancool-217",
+       "p-case-frame-4000d-rs-argb",
+       "p-case-x50",
+       "p-case-meshify-3",
+       "p-case-mf500",
+       "p-case-summit",
+       "p-case-frame-4500x",
+       "p-case-h9-flow-2025",
+       "p-cooler-phantom-spirit-120-evo",
+       "p-cooler-hyper-612-apex",
+       "p-cooler-aqua-elite-240-v3",
+       "p-cooler-liquid-freezer-iii-pro-240",
+       "p-cooler-liquid-freezer-iii-pro-360",
+       "p-cooler-liquid-freezer-iii-pro-420-a-rgb",
+       "p-cooler-galahad-ii-trinity-sl-inf-360",
+       "p-cooler-kraken-plus-360-rgb",
+       "p-cooler-kraken-elite-360-rgb-2025",
+       "p-fans-p12-pro",
+       "p-fans-p12-pro-a-rgb",
+       "p-fans-bionix-p12-a-rgb",
+       "p-fans-proart-pf120",
+       "p-fans-nf-a12x25-g2",
+       "p-fans-nf-a14x25-g2",
+       "p-fans-rs120-argb-3-pack",
+       "p-fans-uni-fan-sl-wireless-120-3-pack",
+       "p-monitor-q27g4zd",
+       "p-monitor-aw2726dm",
+       "p-monitor-aorus-fo27q3",
+       "p-monitor-ultragear-27gx790a",
+       "p-monitor-aw2725q",
+       "p-monitor-rog-swift-pg27aqwp-w",
+       "p-monitor-rog-swift-pg27ucdm",
+       "p-monitor-ultragear-45gx950a"
+      ],
+      "brands": [
+       "AMD",
+       "ASRock",
+       "Gigabyte",
+       "ASUS",
+       "Sapphire",
+       "NVIDIA",
+       "Crucial",
+       "Corsair",
+       "TeamGroup",
+       "SanDisk",
+       "Samsung",
+       "Lexar",
+       "Seagate",
+       "Seasonic",
+       "Enermax",
+       "Cooler Master",
+       "Lian Li",
+       "Fractal Design",
+       "Thermalright",
+       "Arctic",
+       "Noctua",
+       "AOC",
+       "Alienware"
+      ],
+      "prebuilts": [
+       "Starter G1",
+       "Sprint 5070",
+       "Apex X3D",
+       "Titan 5090",
+       "Studio 270",
+       "Render 9950",
+       "Everyday R5",
+       "Home Office Pro"
+      ],
+      "posts": [
+       "A User's Build",
+       "Shoebox 1440p",
+       "Edit Bay"
+      ]
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [
+       "p-gpu-geforce-rtx-5060-ti-8gb-ventus-2x",
+       "p-gpu-geforce-rtx-5060-ti-16gb-ventus-2x",
+       "p-gpu-geforce-rtx-5070-ti-ventus-3x-oc",
+       "p-motherboard-mag-b850-tomahawk-max-wifi-ii",
+       "p-motherboard-mag-b860-tomahawk-wifi",
+       "p-motherboard-mag-z890-tomahawk-wifi-ii",
+       "p-psu-mag-a650bn",
+       "p-psu-mag-a850gl-pcie5",
+       "p-psu-mag-a1000gl-pcie5",
+       "p-monitor-mpg-341cqpx-qd-oled"
+      ],
+      "brands": [
+       "MSI"
+      ],
+      "prebuilts": [],
+      "posts": []
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [
+       "p-case-nr200p-v3",
+       "p-case-h3-flow",
+       "p-case-lancool-207",
+       "p-case-lancool-217",
+       "p-case-frame-4000d-rs-argb",
+       "p-case-x50",
+       "p-case-meshify-3",
+       "p-case-mf500",
+       "p-case-summit",
+       "p-case-frame-4500x",
+       "p-case-h9-flow-2025"
+      ],
+      "brands": [],
+      "prebuilts": [],
+      "posts": []
+     }
+    },
+    {
+     "op": "search",
+     "search": {
+      "parts": [
+       "p-storage-wd-black-sn8100-1tb",
+       "p-storage-wd-black-sn8100-2tb",
+       "p-storage-wd-black-sn8100-4tb"
+      ],
+      "brands": [],
+      "prebuilts": [
+       "Apex X3D",
+       "Titan 5090"
+      ],
+      "posts": []
+     }
+    }
+   ]
+  },
+  {
+   "name": "price history",
+   "ops": [
+    {
+     "op": "priceHistory",
+     "partId": "p-cpu-ryzen-5-7400f"
+    },
+    {
+     "op": "priceHistory",
+     "partId": "p-cpu-ryzen-5-9500f"
+    },
+    {
+     "op": "priceHistory",
+     "partId": "p-gpu-arc-b570-challenger"
+    },
+    {
+     "op": "priceHistory",
+     "partId": "p-gpu-geforce-rtx-5050-windforce-oc"
+    },
+    {
+     "op": "priceHistory",
+     "partId": "p-ram-fury-beast-16gb"
+    },
+    {
+     "op": "priceHistory",
+     "partId": "p-ram-pro-overclocking-32gb"
+    },
+    {
+     "op": "priceHistory",
+     "partId": "p-monitor-se2726hg"
+    },
+    {
+     "op": "priceHistory",
+     "partId": "p-monitor-q27g4zd"
+    },
+    {
+     "op": "priceHistory",
+     "partId": "p-fans-p12-pro"
+    },
+    {
+     "op": "priceHistory",
+     "partId": "p-fans-p12-pro-a-rgb"
+    },
+    {
+     "op": "priceHistory",
+     "partId": "p-nope"
+    }
+   ],
+   "results": [
+    {
+     "op": "priceHistory",
+     "history": {
+      "count": 13,
+      "current": 119,
+      "low": 111,
+      "high": 122,
+      "last": 119,
+      "allPositive": true
+     }
+    },
+    {
+     "op": "priceHistory",
+     "history": {
+      "count": 13,
+      "current": 184,
+      "low": 172,
+      "high": 193,
+      "last": 184,
+      "allPositive": true
+     }
+    },
+    {
+     "op": "priceHistory",
+     "history": {
+      "count": 13,
+      "current": 229,
+      "low": 211,
+      "high": 235,
+      "last": 229,
+      "allPositive": true
+     }
+    },
+    {
+     "op": "priceHistory",
+     "history": {
+      "count": 13,
+      "current": 299,
+      "low": 278,
+      "high": 308,
+      "last": 299,
+      "allPositive": true
+     }
+    },
+    {
+     "op": "priceHistory",
+     "history": {
+      "count": 13,
+      "current": 209,
+      "low": 188,
+      "high": 214,
+      "last": 209,
+      "allPositive": true
+     }
+    },
+    {
+     "op": "priceHistory",
+     "history": {
+      "count": 13,
+      "current": 480,
+      "low": 459,
+      "high": 516,
+      "last": 480,
+      "allPositive": true
+     }
+    },
+    {
+     "op": "priceHistory",
+     "history": {
+      "count": 13,
+      "current": 136,
+      "low": 131,
+      "high": 145,
+      "last": 136,
+      "allPositive": true
+     }
+    },
+    {
+     "op": "priceHistory",
+     "history": {
+      "count": 13,
+      "current": 350,
+      "low": 320,
+      "high": 358,
+      "last": 350,
+      "allPositive": true
+     }
+    },
+    {
+     "op": "priceHistory",
+     "history": {
+      "count": 13,
+      "current": 6,
+      "low": 5,
+      "high": 6,
+      "last": 6,
+      "allPositive": true
+     }
+    },
+    {
+     "op": "priceHistory",
+     "history": {
+      "count": 13,
+      "current": 16,
+      "low": 15,
+      "high": 17,
+      "last": 16,
+      "allPositive": true
+     }
+    },
+    {
+     "op": "priceHistory",
+     "error": {
+      "status": 404,
+      "code": "NOT_FOUND",
+      "message": "That part does not exist."
+     }
+    }
+   ]
+  }
+ ]
+}

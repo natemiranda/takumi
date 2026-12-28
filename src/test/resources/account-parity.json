@@ -1,0 +1,1514 @@
+{
+ "scenarios": [
+  {
+   "name": "register validation order",
+   "ops": [
+    {
+     "op": "me"
+    },
+    {
+     "op": "register",
+     "email": "not-an-email",
+     "password": "longenough1",
+     "displayName": "New Person"
+    },
+    {
+     "op": "register",
+     "email": "a@b.co",
+     "password": "short",
+     "displayName": "New Person"
+    },
+    {
+     "op": "register",
+     "email": "a@b.co",
+     "password": "longenough1",
+     "displayName": "   "
+    },
+    {
+     "op": "register",
+     "email": "demo@takumi.test",
+     "password": "longenough1",
+     "displayName": "New Person"
+    },
+    {
+     "op": "register",
+     "email": "  New.Person@Example.COM  ",
+     "password": "longenough1",
+     "displayName": "  Nova  "
+    },
+    {
+     "op": "me"
+    }
+   ],
+   "results": [
+    {
+     "op": "me",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "register",
+     "error": {
+      "status": 422,
+      "code": "BAD_EMAIL",
+      "message": "Enter a valid email address."
+     }
+    },
+    {
+     "op": "register",
+     "error": {
+      "status": 422,
+      "code": "WEAK_PASSWORD",
+      "message": "Use at least 8 characters for your password."
+     }
+    },
+    {
+     "op": "register",
+     "error": {
+      "status": 422,
+      "code": "NAME_REQUIRED",
+      "message": "Enter a display name."
+     }
+    },
+    {
+     "op": "register",
+     "error": {
+      "status": 409,
+      "code": "EMAIL_TAKEN",
+      "message": "An account already uses that email."
+     }
+    },
+    {
+     "op": "register",
+     "user": {
+      "email": "new.person@example.com",
+      "displayName": "Nova",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "me",
+     "user": {
+      "email": "new.person@example.com",
+      "displayName": "Nova",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "register keeps guest builds and cart",
+   "ops": [
+    {
+     "op": "createBuild",
+     "name": "Mine"
+    },
+    {
+     "op": "cartAdd",
+     "partId": "p-cpu-ryzen-5-7400f",
+     "listingIdx": 0,
+     "quantity": 2
+    },
+    {
+     "op": "register",
+     "email": "kept@example.com",
+     "password": "longenough1",
+     "displayName": "New Person"
+    },
+    {
+     "op": "listBuilds"
+    },
+    {
+     "op": "getCart"
+    }
+   ],
+   "results": [
+    {
+     "op": "createBuild",
+     "ok": true
+    },
+    {
+     "op": "cartAdd",
+     "cart": {
+      "itemCount": 2,
+      "subtotal": 238
+     }
+    },
+    {
+     "op": "register",
+     "user": {
+      "email": "kept@example.com",
+      "displayName": "New Person",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "listBuilds",
+     "names": [
+      "Mine"
+     ]
+    },
+    {
+     "op": "getCart",
+     "cart": {
+      "itemCount": 2,
+      "subtotal": 238
+     }
+    }
+   ]
+  },
+  {
+   "name": "login unknown email",
+   "ops": [
+    {
+     "op": "login",
+     "email": "nobody@example.com"
+    },
+    {
+     "op": "login",
+     "email": ""
+    },
+    {
+     "op": "me"
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "error": {
+      "status": 401,
+      "code": "BAD_CREDENTIALS",
+      "message": "No account found with that email."
+     }
+    },
+    {
+     "op": "login",
+     "error": {
+      "status": 401,
+      "code": "BAD_CREDENTIALS",
+      "message": "No account found with that email."
+     }
+    },
+    {
+     "op": "me",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "login demo",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "me"
+    },
+    {
+     "op": "logout"
+    },
+    {
+     "op": "me"
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Takumi Builder",
+      "bio": "Hardware Enthusiast & PC Builder",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "me",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Takumi Builder",
+      "bio": "Hardware Enthusiast & PC Builder",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "logout",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "me",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "login email is trimmed and case blind",
+   "ops": [
+    {
+     "op": "login",
+     "email": "  DEMO@takumi.test "
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Takumi Builder",
+      "bio": "Hardware Enthusiast & PC Builder",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "guest builds and cart move into the account",
+   "ops": [
+    {
+     "op": "createBuild",
+     "name": "Guest rig"
+    },
+    {
+     "op": "createBuild",
+     "name": "Second"
+    },
+    {
+     "op": "cartAdd",
+     "partId": "p-cpu-ryzen-5-7400f",
+     "listingIdx": 0,
+     "quantity": 1
+    },
+    {
+     "op": "cartAdd",
+     "partId": "p-gpu-arc-b570-challenger",
+     "listingIdx": 1,
+     "quantity": 2
+    },
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "listBuilds"
+    },
+    {
+     "op": "getCart"
+    }
+   ],
+   "results": [
+    {
+     "op": "createBuild",
+     "ok": true
+    },
+    {
+     "op": "createBuild",
+     "ok": true
+    },
+    {
+     "op": "cartAdd",
+     "cart": {
+      "itemCount": 1,
+      "subtotal": 119
+     }
+    },
+    {
+     "op": "cartAdd",
+     "cart": {
+      "itemCount": 3,
+      "subtotal": 577
+     }
+    },
+    {
+     "op": "login",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Takumi Builder",
+      "bio": "Hardware Enthusiast & PC Builder",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "listBuilds",
+     "names": [
+      "Second",
+      "Guest rig"
+     ]
+    },
+    {
+     "op": "getCart",
+     "cart": {
+      "itemCount": 3,
+      "subtotal": 577
+     }
+    }
+   ]
+  },
+  {
+   "name": "adoption merges into the account's existing cart",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "cartAdd",
+     "partId": "p-ram-fury-beast-16gb",
+     "listingIdx": 0,
+     "quantity": 1
+    },
+    {
+     "op": "logout"
+    },
+    {
+     "op": "cartAdd",
+     "partId": "p-cpu-ryzen-5-7400f",
+     "listingIdx": 0,
+     "quantity": 1
+    },
+    {
+     "op": "cartAdd",
+     "partId": "p-ram-fury-beast-16gb",
+     "listingIdx": 0,
+     "quantity": 2
+    },
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "getCart"
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Takumi Builder",
+      "bio": "Hardware Enthusiast & PC Builder",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "cartAdd",
+     "cart": {
+      "itemCount": 1,
+      "subtotal": 210
+     }
+    },
+    {
+     "op": "logout",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "cartAdd",
+     "cart": {
+      "itemCount": 1,
+      "subtotal": 119
+     }
+    },
+    {
+     "op": "cartAdd",
+     "cart": {
+      "itemCount": 3,
+      "subtotal": 539
+     }
+    },
+    {
+     "op": "login",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Takumi Builder",
+      "bio": "Hardware Enthusiast & PC Builder",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "getCart",
+     "cart": {
+      "itemCount": 4,
+      "subtotal": 749
+     }
+    }
+   ]
+  },
+  {
+   "name": "guest settings fill blanks on login",
+   "ops": [
+    {
+     "op": "updateSettings",
+     "patch": {
+      "experienceLevel": "BEGINNER",
+      "darkMode": true
+     }
+    },
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "me"
+    }
+   ],
+   "results": [
+    {
+     "op": "updateSettings",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": "BEGINNER",
+       "darkMode": true,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "login",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Takumi Builder",
+      "bio": "Hardware Enthusiast & PC Builder",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": true,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "me",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Takumi Builder",
+      "bio": "Hardware Enthusiast & PC Builder",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": true,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "guest settings fill blanks after register",
+   "ops": [
+    {
+     "op": "updateSettings",
+     "patch": {
+      "experienceLevel": "BEGINNER",
+      "darkMode": false
+     }
+    },
+    {
+     "op": "register",
+     "email": "blank@example.com",
+     "password": "longenough1",
+     "displayName": "New Person"
+    },
+    {
+     "op": "me"
+    }
+   ],
+   "results": [
+    {
+     "op": "updateSettings",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": "BEGINNER",
+       "darkMode": false,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "register",
+     "user": {
+      "email": "blank@example.com",
+      "displayName": "New Person",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "BEGINNER",
+       "darkMode": false,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "me",
+     "user": {
+      "email": "blank@example.com",
+      "displayName": "New Person",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "BEGINNER",
+       "darkMode": false,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "profile needs an account",
+   "ops": [
+    {
+     "op": "updateProfile",
+     "patch": {
+      "displayName": "X"
+     }
+    },
+    {
+     "op": "changePassword",
+     "currentPassword": "x",
+     "newPassword": "longenough1"
+    },
+    {
+     "op": "deleteAccount"
+    }
+   ],
+   "results": [
+    {
+     "op": "updateProfile",
+     "error": {
+      "status": 401,
+      "code": "SIGN_IN_REQUIRED",
+      "message": "Sign in to do that."
+     }
+    },
+    {
+     "op": "changePassword",
+     "error": {
+      "status": 401,
+      "code": "SIGN_IN_REQUIRED",
+      "message": "Sign in to do that."
+     }
+    },
+    {
+     "op": "deleteAccount",
+     "error": {
+      "status": 401,
+      "code": "SIGN_IN_REQUIRED",
+      "message": "Sign in to do that."
+     }
+    }
+   ]
+  },
+  {
+   "name": "profile edits",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "updateProfile",
+     "patch": {
+      "displayName": "  Renamed  "
+     }
+    },
+    {
+     "op": "updateProfile",
+     "patch": {
+      "bio": "New bio",
+      "avatarUrl": "https://example.com/a.png"
+     }
+    },
+    {
+     "op": "updateProfile",
+     "patch": {
+      "avatarUrl": null
+     }
+    },
+    {
+     "op": "updateProfile",
+     "patch": {
+      "displayName": "   "
+     }
+    },
+    {
+     "op": "updateProfile",
+     "patch": {
+      "email": "bad"
+     }
+    },
+    {
+     "op": "updateProfile",
+     "patch": {
+      "email": "auser@takumi.test"
+     }
+    },
+    {
+     "op": "updateProfile",
+     "patch": {
+      "email": "  Fresh@Example.com "
+     }
+    },
+    {
+     "op": "updateProfile",
+     "patch": {
+      "email": "fresh@example.com"
+     }
+    },
+    {
+     "op": "updateProfile",
+     "patch": {}
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Takumi Builder",
+      "bio": "Hardware Enthusiast & PC Builder",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "updateProfile",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Renamed",
+      "bio": "Hardware Enthusiast & PC Builder",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "updateProfile",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Renamed",
+      "bio": "New bio",
+      "avatarUrl": "https://example.com/a.png",
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "updateProfile",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Renamed",
+      "bio": "New bio",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "updateProfile",
+     "error": {
+      "status": 422,
+      "code": "NAME_REQUIRED",
+      "message": "Enter a display name."
+     }
+    },
+    {
+     "op": "updateProfile",
+     "error": {
+      "status": 422,
+      "code": "BAD_EMAIL",
+      "message": "Enter a valid email address."
+     }
+    },
+    {
+     "op": "updateProfile",
+     "error": {
+      "status": 409,
+      "code": "EMAIL_TAKEN",
+      "message": "An account already uses that email."
+     }
+    },
+    {
+     "op": "updateProfile",
+     "user": {
+      "email": "fresh@example.com",
+      "displayName": "Renamed",
+      "bio": "New bio",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "updateProfile",
+     "user": {
+      "email": "fresh@example.com",
+      "displayName": "Renamed",
+      "bio": "New bio",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "updateProfile",
+     "user": {
+      "email": "fresh@example.com",
+      "displayName": "Renamed",
+      "bio": "New bio",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "change password validation",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "changePassword",
+     "currentPassword": "",
+     "newPassword": "longenough1"
+    },
+    {
+     "op": "changePassword",
+     "currentPassword": null,
+     "newPassword": "longenough1"
+    },
+    {
+     "op": "changePassword",
+     "currentPassword": "x",
+     "newPassword": "short"
+    },
+    {
+     "op": "changePassword",
+     "currentPassword": "x",
+     "newPassword": null
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Takumi Builder",
+      "bio": "Hardware Enthusiast & PC Builder",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "changePassword",
+     "error": {
+      "status": 422,
+      "code": "PASSWORD_REQUIRED",
+      "message": "Enter your current password."
+     }
+    },
+    {
+     "op": "changePassword",
+     "error": {
+      "status": 422,
+      "code": "PASSWORD_REQUIRED",
+      "message": "Enter your current password."
+     }
+    },
+    {
+     "op": "changePassword",
+     "error": {
+      "status": 422,
+      "code": "WEAK_PASSWORD",
+      "message": "Use at least 8 characters for your new password."
+     }
+    },
+    {
+     "op": "changePassword",
+     "error": {
+      "status": 422,
+      "code": "WEAK_PASSWORD",
+      "message": "Use at least 8 characters for your new password."
+     }
+    }
+   ]
+  },
+  {
+   "name": "settings",
+   "ops": [
+    {
+     "op": "updateSettings",
+     "patch": {
+      "textSize": "LARGE"
+     }
+    },
+    {
+     "op": "updateSettings",
+     "patch": {
+      "highContrast": true,
+      "reduceMotion": true
+     }
+    },
+    {
+     "op": "updateSettings",
+     "patch": {
+      "darkMode": true
+     }
+    },
+    {
+     "op": "updateSettings",
+     "patch": {
+      "darkMode": null
+     }
+    },
+    {
+     "op": "updateSettings",
+     "patch": {
+      "experienceLevel": "EXPERIENCED"
+     }
+    },
+    {
+     "op": "updateSettings",
+     "patch": {
+      "experienceLevel": null
+     }
+    },
+    {
+     "op": "updateSettings",
+     "patch": {}
+    }
+   ],
+   "results": [
+    {
+     "op": "updateSettings",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "LARGE",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "updateSettings",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "LARGE",
+       "highContrast": true,
+       "reduceMotion": true
+      }
+     }
+    },
+    {
+     "op": "updateSettings",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": true,
+       "textSize": "LARGE",
+       "highContrast": true,
+       "reduceMotion": true
+      }
+     }
+    },
+    {
+     "op": "updateSettings",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "LARGE",
+       "highContrast": true,
+       "reduceMotion": true
+      }
+     }
+    },
+    {
+     "op": "updateSettings",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "LARGE",
+       "highContrast": true,
+       "reduceMotion": true
+      }
+     }
+    },
+    {
+     "op": "updateSettings",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "LARGE",
+       "highContrast": true,
+       "reduceMotion": true
+      }
+     }
+    },
+    {
+     "op": "updateSettings",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "LARGE",
+       "highContrast": true,
+       "reduceMotion": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "delete account removes everything",
+   "ops": [
+    {
+     "op": "register",
+     "email": "gone@example.com",
+     "password": "longenough1",
+     "displayName": "New Person"
+    },
+    {
+     "op": "createBuild",
+     "name": "Doomed"
+    },
+    {
+     "op": "cartAdd",
+     "partId": "p-cpu-ryzen-5-7400f",
+     "listingIdx": 0,
+     "quantity": null
+    },
+    {
+     "op": "deleteAccount"
+    },
+    {
+     "op": "me"
+    },
+    {
+     "op": "listBuilds"
+    },
+    {
+     "op": "getCart"
+    },
+    {
+     "op": "login",
+     "email": "gone@example.com"
+    }
+   ],
+   "results": [
+    {
+     "op": "register",
+     "user": {
+      "email": "gone@example.com",
+      "displayName": "New Person",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "createBuild",
+     "ok": true
+    },
+    {
+     "op": "cartAdd",
+     "cart": {
+      "itemCount": 1,
+      "subtotal": 119
+     }
+    },
+    {
+     "op": "deleteAccount",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "me",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "listBuilds",
+     "names": []
+    },
+    {
+     "op": "getCart",
+     "cart": {
+      "itemCount": 0,
+      "subtotal": 0
+     }
+    },
+    {
+     "op": "login",
+     "error": {
+      "status": 401,
+      "code": "BAD_CREDENTIALS",
+      "message": "No account found with that email."
+     }
+    }
+   ]
+  },
+  {
+   "name": "logout gives a fresh guest",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "createBuild",
+     "name": "Demo build"
+    },
+    {
+     "op": "logout"
+    },
+    {
+     "op": "listBuilds"
+    },
+    {
+     "op": "me"
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Takumi Builder",
+      "bio": "Hardware Enthusiast & PC Builder",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "createBuild",
+     "ok": true
+    },
+    {
+     "op": "logout",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "listBuilds",
+     "names": []
+    },
+    {
+     "op": "me",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "register after logout",
+   "ops": [
+    {
+     "op": "login",
+     "email": "demo@takumi.test"
+    },
+    {
+     "op": "logout"
+    },
+    {
+     "op": "register",
+     "email": "second@example.com",
+     "password": "longenough1",
+     "displayName": "Second"
+    },
+    {
+     "op": "me"
+    }
+   ],
+   "results": [
+    {
+     "op": "login",
+     "user": {
+      "email": "demo@takumi.test",
+      "displayName": "Takumi Builder",
+      "bio": "Hardware Enthusiast & PC Builder",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": "EXPERIENCED",
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "logout",
+     "user": {
+      "email": null,
+      "displayName": "Guest",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": true,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "register",
+     "user": {
+      "email": "second@example.com",
+      "displayName": "Second",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    },
+    {
+     "op": "me",
+     "user": {
+      "email": "second@example.com",
+      "displayName": "Second",
+      "bio": "",
+      "avatarUrl": null,
+      "isGuest": false,
+      "settings": {
+       "experienceLevel": null,
+       "darkMode": null,
+       "textSize": "NORMAL",
+       "highContrast": false,
+       "reduceMotion": false
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
